@@ -5,993 +5,542 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rashmi Bhatia | Architecture Portfolio</title>
 
-    <!-- Copyright & Authorship Metadata -->
     <meta name="author" content="Rashmi Bhatia">
     <meta name="copyright" content="&copy; 2026 Rashmi Bhatia. All rights reserved.">
-    <meta name="rights" content="All images, drawings, models, and written content are the intellectual property of Rashmi Bhatia. Unauthorized reproduction, distribution, or use is strictly prohibited.">
     <meta name="dcterms.creator" content="Rashmi Bhatia">
-    <meta name="dcterms.rights" content="Copyright 2026 Rashmi Bhatia. All rights reserved.">
     <meta name="dcterms.dateCopyrighted" content="2026">
-    <meta name="robots" content="noindex, nofollow, noimageindex">
-    <meta name="description" content="Architecture, design, art, and cultural storytelling portfolio of Rashmi Bhatia, B.Arch student at the University of Oregon.">
+    <meta name="description" content="Architecture portfolio of Rashmi Bhatia, B.Arch student at the University of Oregon.">
 
-    <!-- Favicon: RB monogram, charcoal with beige dot -->
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231a1a1a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='34' font-weight='600' fill='%23faf9f7' text-anchor='middle'%3ER%3C/text%3C%3Ccircle cx='48' cy='48' r='5' fill='%23c5a47e'/%3E%3C/svg%3E">
-
-    <!-- Open Graph / social sharing -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Rashmi Bhatia | Architecture Portfolio">
-    <meta property="og:description" content="Architecture, design, art, and cultural storytelling portfolio of Rashmi Bhatia, B.Arch student at the University of Oregon.">
-    <meta property="og:image" content="images/bottu_mag_cover.jpg">
-    <meta property="og:site_name" content="Rashmi Bhatia — Architecture Portfolio">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Rashmi Bhatia | Architecture Portfolio">
-    <meta name="twitter:description" content="Architecture, design, art, and cultural storytelling portfolio of Rashmi Bhatia, B.Arch student at the University of Oregon.">
-    <meta name="twitter:image" content="images/bottu_mag_cover.jpg">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f4f1ea'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='600' fill='%230b0b0b' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navigation -->
-    <nav class="nav" id="nav">
-        <a href="#hero" class="nav-logo">RB</a>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-label="Page reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+    <!-- Header -->
+    <header class="site-header" id="siteHeader">
+        <a href="#top" class="brand" aria-label="Rashmi Bhatia — home"><img src="images/rashmi-bhatia-logo.png" alt="Rashmi Bhatia"></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
             <span></span><span></span><span></span>
         </button>
-        <div class="nav-right">
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
                 <li><a href="#studios-index">Design Studios</a></li>
-                <li><a href="#culture">Art &amp; Personal Projects</a></li>
+                <li><a href="#personal">Personal Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#resume">Resume &amp; Contact</a></li>
             </ul>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-                <svg class="theme-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="5"/>
-                    <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
-                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-                    <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
-                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-                </svg>
-                <svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                </svg>
-            </button>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <div class="hero-bg" aria-hidden="true"></div>
-        <div class="hero-content">
-            <p class="hero-pre">University of Oregon &mdash; B.Arch</p>
-            <h1 class="hero-title">
-                <span class="hero-name">Rashmi</span>
-                <span class="hero-name">Bhatia</span>
-            </h1>
-            <p class="hero-sub">Architecture &bull; Design &bull; Art</p>
-            <p class="hero-philosophy">Find perfection in the imperfect.</p>
-            <div class="hero-cta">
-                <a href="#arch222" class="btn btn-primary">View Work</a>
+    <!-- TITLE PAGE -->
+    <section class="hero title-page" id="top">
+        <div class="container">
+            <div class="title-artwork" role="group" aria-label="Selected architecture, sketchbook, and model images">
+                <img class="title-artwork-item title-atrium" src="images/title-atrium.png" alt="Light-filled architectural interior" fetchpriority="high">
+                <img class="title-artwork-item title-architecture" src="images/title-architecture.png" alt="Architectural model rendering">
+                <img class="title-artwork-item title-model" src="images/title-model.png" alt="Physical architecture model study">
+                <img class="title-artwork-item title-sketchbook" src="images/title-sketchbook.png" alt="Hand-drawn architecture in Rashmi’s sketchbook">
+            </div>
+            <div class="hero-cta title-actions">
+                <a href="#studios-index" class="btn btn-outline">View Work</a>
                 <a href="resume_rashmi_bhatia.pdf" download class="btn btn-outline">Download Resume</a>
                 <a href="#contact" class="btn btn-outline">Get in Touch</a>
             </div>
         </div>
-        <div class="hero-scroll">
-            <span>Scroll</span>
-            <div class="scroll-line"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+        <div class="container about-copy">
+            <p class="section-label">About</p>
+            <p class="about-body">
+                Hi, I&rsquo;m Rashmi! Raised in Fremont, California and currently in my second year studying
+                architecture at the University of Oregon, I&rsquo;m fascinated by how we translate ideas from
+                loose, hand-drawn lines into complex digital worlds. Lately, I&rsquo;ve been channeling that
+                curiosity into researching new digital mediums and tools for spatial design. When I&rsquo;m not
+                in studio or experimenting on screen, I&rsquo;m traveling, exploring local coffee shops, and
+                filling sketchbooks with the places I visit.
+            </p>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section class="section about" id="about">
+    <!-- DESIGN STUDIOS index -->
+    <section class="section studios-index" id="studios-index">
         <div class="container">
-            <div class="about-grid">
-                <div class="about-text">
-                    <p class="section-label">About</p>
-                    <h2 class="section-title">Finding perfection in the imperfect</h2>
-                    <p class="about-body">
-                        As an architecture student at the University of Oregon, my design principle is simple:
-                        find perfection in the imperfect. I seek to find beauty in everything around me, bringing
-                        that perspective into every space I design. My work bridges hand-crafted techniques with
-                        advanced digital tools. I love balancing analog methods &mdash; graphite, charcoal, plaster
-                        casting, and physical fabrication &mdash; with precise digital workflows using AutoCAD,
-                        Rhino, Grasshopper, the Adobe Suite, and emerging AI platforms like Raven AI. Before UO,
-                        my background was shaped by rigorous training at Ichen Art Academy, an architecture
-                        workshop at Cal Poly SLO, and founding my graphic design business,
-                        <em>Brushmi's Designs</em>. Today, I channel my passion for community into roles with
-                        AIAS, the UO SACA Promo Committee, and as a co-creator of <em>Bottu Mag</em>. Above all,
-                        I design with compassion, joy, and an absolute dedication to the craft.
-                    </p>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-num">4</span>
-                            <span class="stat-label">Courses</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-num">4.1</span>
-                            <span class="stat-label">GPA &mdash; <a href="https://provost.uoregon.edu/deans-list" target="_blank" rel="noopener" class="deans-list-link">Dean's List</a></span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-num">30+</span>
-                            <span class="stat-label">Studio Projects</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Design Studios Index — chapter jump cards -->
-    <section class="section studios-index" id="studios-index" aria-label="Design studios index">
-        <div class="container">
-            <p class="section-label">Design Studios</p>
-            <h2 class="section-title">Five courses, one design journey</h2>
+            <h2 class="huge-heading">Design Studios:</h2>
+            <div class="index-head" style="margin-top: 2rem;"></div>
             <div class="studio-index-grid">
-                <a href="#arch222" class="studio-index-card">
+                <a href="#arch383" class="studio-index-card">
+                    <img class="studio-index-image" src="images/arch383/arch383-04-massing.webp" alt="ARCH 383 market hall massing study" loading="lazy">
                     <span class="studio-index-num">01</span>
-                    <span class="studio-index-course">ARCH 222</span>
-                    <span class="studio-index-title">Computer Graphics Studio</span>
-                    <span class="studio-index-meta">Digital · Rhino · Grasshopper · AI</span>
+                    <span class="studio-index-course">ARCH 383</span>
+                    <span class="studio-index-title">Market Hall</span>
+                    <span class="studio-index-meta">Fall &middot; 2nd Year</span>
                 </a>
                 <a href="#arch284-studio" class="studio-index-card">
+                    <img class="studio-index-image" src="images/arch284_photo_b.jpg" alt="ARCH 284 design studio review" loading="lazy">
                     <span class="studio-index-num">02</span>
                     <span class="studio-index-course">ARCH 284</span>
-                    <span class="studio-index-title">Design Studio II</span>
-                    <span class="studio-index-meta">Foothills Field Institute</span>
+                    <span class="studio-index-title">Foothills Field Institute</span>
+                    <span class="studio-index-meta">Spring &middot; 1st Year</span>
                 </a>
                 <a href="#design-studio" class="studio-index-card">
+                    <img class="studio-index-image" src="images/arch283_final_gate_path.jpg" alt="ARCH 283 final spatial sequence model" loading="lazy">
                     <span class="studio-index-num">03</span>
                     <span class="studio-index-course">ARCH 283</span>
-                    <span class="studio-index-title">Design Studio</span>
-                    <span class="studio-index-meta">Spatial Thinking Through Making</span>
+                    <span class="studio-index-title">Spatial Thinking</span>
+                    <span class="studio-index-meta">Winter &middot; 1st Year</span>
                 </a>
-                <a href="#design-skills" class="studio-index-card">
+            </div>
+
+            <h3 class="notable-label">Notable Courses</h3>
+            <div class="studio-index-grid">
+                <a href="#arch222" class="studio-index-card">
+                    <img class="studio-index-image" src="images/arch222_m3_frames.png" alt="ARCH 222 digital frame study" loading="lazy">
                     <span class="studio-index-num">04</span>
-                    <span class="studio-index-course">ARCH 202</span>
-                    <span class="studio-index-title">Design Skills</span>
-                    <span class="studio-index-meta">Orthographic · Paraline · Model</span>
+                    <span class="studio-index-course">ARCH 222</span>
+                    <span class="studio-index-title">Computer Graphics</span>
+                    <span class="studio-index-meta">Winter &middot; 1st Year</span>
                 </a>
-                <a href="#studio" class="studio-index-card">
-                    <span class="studio-index-num">05</span>
-                    <span class="studio-index-course">Studio</span>
-                    <span class="studio-index-title">From Concept to Model</span>
-                    <span class="studio-index-meta">Photography · Models · Long Span · City</span>
+                <a href="#spatial-composition" class="studio-index-card">
+                    <img class="studio-index-image" src="images/spatial/spatial-01-hero-oblique.jpg" alt="Spatial composition model study" loading="lazy">
+                    <span class="studio-index-num">04</span>
+                    <span class="studio-index-course">ARCH 450</span>
+                    <span class="studio-index-title">Spatial Composition</span>
+                    <span class="studio-index-meta">Fall &middot; 2nd Year</span>
+                </a>
+                <a href="#building-construction" class="studio-index-card">
+                    <img class="studio-index-image" src="images/construction/construction-structural-axon.png" alt="Building construction structural axonometric" loading="lazy">
+                    <span class="studio-index-num">04</span>
+                    <span class="studio-index-course">ARCH 470</span>
+                    <span class="studio-index-title">Building Construction</span>
+                    <span class="studio-index-meta">Fall &middot; 2nd Year</span>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- ARCH 222 Computer Graphics / Digital Methods Section -->
-    <section class="section projects-section" id="arch222">
+    <!-- ARCH 383 -->
+    <section class="course-section" id="arch383">
         <div class="container">
-            <p class="section-label">Studio 01 &mdash; ARCH 222 &mdash; Intro to Digital Design Methods</p>
-            <h2 class="section-title">Computer Graphics Studio</h2>
-            <p class="section-intro">
-                A workflow-focused studio bridging hand-crafted design and digital practice: Rhino modeling,
-                Grasshopper parametric generation, laser-cut fabrication, photoreal Rhino rendering, and
-                AI-assisted visualization with Raven AI / ChatGPT / Gemini (Nano Banana) / Adobe Firefly.
-            </p>
-        </div>
-
-        <div class="projects-grid">
-            <div class="project-card" data-category="digital">
-                <div class="project-images">
-                    <img src="images/arch222_m1_laser_cut.png" alt="ARCH 222 Module 1 - Laser Cut Model" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Module 01</span>
-                    <h3>Digital Model &amp; Laser Cut</h3>
-                    <div class="project-meta">
-                        <span>Rhino &amp; Laser Cutter</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="digital">
-                <div class="project-images">
-                    <img src="images/arch222_m2_grasshopper_fence.png" alt="ARCH 222 Module 2 - Grasshopper Fence" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Module 02</span>
-                    <h3>Grasshopper Fence Generation</h3>
-                    <div class="project-meta">
-                        <span>Rhino + Grasshopper</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="digital">
-                <div class="project-images">
-                    <img src="images/arch222_m3_frames.png" alt="ARCH 222 Module 3 - Digital Frames" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Module 03</span>
-                    <h3>Topography &amp; Digital Frames</h3>
-                    <div class="project-meta">
-                        <span>Rhino &amp; Physical Models</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card wide" data-category="digital">
-                <div class="project-images">
-                    <img src="images/arch222_m4_studio_ai.png" alt="ARCH 222 Module 4 - Studio Project & AI Rendering" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Module 04</span>
-                    <h3>Studio Project &amp; AI Rendering</h3>
-                    <div class="project-meta">
-                        <span>Rhino Render &amp; AI Image Gen</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card wide">
-                <div class="project-info" style="padding: 2.5rem 2rem;">
-                    <span class="project-tag">Course Booklet</span>
-                    <h3>ARCH 222 &mdash; Full Course Booklet</h3>
-                    <div class="resume-actions" style="margin-top: 1.25rem;">
-                        <a href="images/arch222_booklet.pdf" target="_blank" class="btn btn-primary">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px; margin-right: 6px;">
-                                <path d="M1 12s5-8 11-8 11 8 11 8-5 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
-                            </svg>
-                            View Booklet
-                        </a>
-                        <a href="images/arch222_booklet.pdf" download class="btn btn-outline">Download PDF</a>
-                    </div>
-                    <div class="project-meta">
-                        <span>ARCH 222 &bull; University of Oregon</span>
-                        <span>83 Pages</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ARCH 284 Design Studio II Section -->
-    <section class="section projects-section contrast-section" id="arch284-studio">
-        <div class="container">
-            <p class="section-label">Studio 02 &mdash; ARCH 284 &mdash; Architectural Design Studio II</p>
-            <h2 class="section-title">From Concept to Habitable Form</h2>
-            <p class="section-intro">
-                Building on ARCH 283, this studio advances from abstract spatial exercises into an integrated
-                building proposal: the <strong>Foothills Field Institute</strong>, a public biology research center
-                for students and teachers sited in the foothills. The project resolves a real program through a
-                butterfly roof that harvests rainwater into a site water feature, a rooftop garden, reworked
-                circulation that opens up initially-cramped spaces, and a considered material palette &mdash;
-                evolving through midterm and final pinups in response to review feedback.
-            </p>
-        </div>
-
-        <div class="projects-grid">
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch284_photo_a.jpg" alt="Foothills Field Institute - Midterm Pinup, Photo 01" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Midterm Pinup</span>
-                    <h3>Photo 01</h3>
-                    <div class="project-meta">
-                        <span>Mixed Media</span>
-                        <span>Midterm</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch284_photo_b.jpg" alt="Foothills Field Institute - Midterm Pinup, Photo 02" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Midterm Pinup</span>
-                    <h3>Photo 02</h3>
-                    <div class="project-meta">
-                        <span>Mixed Media</span>
-                        <span>Midterm</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch284_photo_c.jpg" alt="Foothills Field Institute - Final Pinup, Photo 03" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Final Pinup</span>
-                    <h3>Photo 03</h3>
-                    <div class="project-meta">
-                        <span>Mixed Media</span>
-                        <span>Final</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card wide">
-                <div class="project-info" style="padding: 2.5rem 2rem;">
-                    <span class="project-tag">Midterm Summary</span>
-                    <h3>Foothills Field Institute &mdash; Midterm Booklet</h3>
-                    <div class="resume-actions" style="margin-top: 1.25rem;">
-                        <a href="images/arch284_midterm_summary.pdf" target="_blank" class="btn btn-primary">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px; margin-right: 6px;">
-                                <path d="M1 12s5-8 11-8 11 8 11 8-5 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
-                            </svg>
-                            View Summary
-                        </a>
-                        <a href="images/arch284_midterm_summary.pdf" download class="btn btn-outline">Download PDF</a>
-                    </div>
-                    <div class="project-meta">
-                        <span>ARCH 284 &bull; University of Oregon</span>
-                        <span>11 Pages</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ARCH 283 Design Studio Section -->
-    <section class="section projects-section contrast-section" id="design-studio">
-        <div class="container">
-            <p class="section-label">Studio 03 &mdash; ARCH 283 &mdash; Architectural Design Studio</p>
-            <h2 class="section-title">Spatial Thinking Through Making</h2>
-            <p class="section-intro">
-                This studio fundamentally shifted my perspective on architectural representation, challenging me 
-                to view it not merely as a documentation tool but as an active and critical method of spatial analysis. 
-                By balancing precise technical hand drafting with atmospheric explorations in charcoal, plaster, 
-                and mixed media, I discovered that representation is the foundational language of environmental design.
-            </p>
-        </div>
-
-        <div class="projects-grid">
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch283_hand_drawing.jpg" alt="Hand Drawing Studies" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Observational Drawing</span>
-                    <h3>Hand Drawing Studies</h3>
-                    <p>Time-pressured studies capturing the hand in 30-second, 5-minute, and 15-minute intervals, culminating in a 60-minute study drawn entirely from memory &mdash; a test of mental mapping and the courage to trust one's own hand.</p>
-                    <div class="project-meta">
-                        <span>Graphite</span>
-                        <span>8.5" x 11"</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch283_01_seven_points.jpg" alt="Seven Points in Collaboration" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 01</span>
-                    <h3>Seven Points in Collaboration</h3>
-                    <p>Collaborative drawing exercise exploring how multiple hands and perspectives can converge on a single composition through shared spatial logic.</p>
-                    <div class="project-meta">
-                        <span>Micron Pen</span>
-                        <span>11" x 17"</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch283_02_line_composition.jpg" alt="Line Composition" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 02</span>
-                    <h3>Line Composition</h3>
-                    <p>Translating linear relationships into three-dimensional form through chipboard and cardstock, exploring how lines define and divide space.</p>
-                    <div class="project-meta">
-                        <span>Chipboard &amp; Cardstock</span>
-                        <span>7" x 7"</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch283_03_plane.jpg" alt="Plane Study" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 03</span>
-                    <h3>Plane</h3>
-                    <p>Investigating how planar elements create enclosure, threshold, and spatial hierarchy through paper and cardboard constructions.</p>
-                    <div class="project-meta">
-                        <span>Paper &amp; Cardboard</span>
-                        <span>7" x 7"</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch283_04_canopy.jpg" alt="Canopy" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 04</span>
-                    <h3>Canopy</h3>
-                    <p>Designing an overhead structure that mediates between interior and exterior, exploring shelter, shade, and the filtering of light through mixed media.</p>
-                    <div class="project-meta">
-                        <span>Mixed Media</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch283_04b_landform.jpg" alt="Landform" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 04b</span>
-                    <h3>Landform</h3>
-                    <p>Sculpting terrain to understand how topography shapes architectural decisions &mdash; from drainage to views to the experience of ascent and descent.</p>
-                    <div class="project-meta">
-                        <span>Cardboard &amp; Foamboard</span>
-                        <span>7" x 7"</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch283_05_mass_wall.jpg" alt="Mass - Inhibited Wall" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 05</span>
-                    <h3>Mass &mdash; Inhibited Wall</h3>
-                    <p>A plaster casting exploring mass, weight, and the carving of space within solid form. Understanding how walls contain, direct, and reveal.</p>
-                    <div class="project-meta">
-                        <span>Plaster</span>
-                        <span>4" x 7"</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card wide" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch283_midterm_gate_path.jpg" alt="Midterm - Gate, Path, Garden, Room" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Midterm Review</span>
-                    <h3>Gate, Path, Garden, Room</h3>
-                    <p>An integrated spatial sequence exploring threshold (gate), movement (path), enclosure (garden), and inhabitation (room) &mdash; the fundamental elements of architectural experience.</p>
-                    <div class="project-meta">
-                        <span>Mixed Media</span>
-                        <span>Midterm</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card wide" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch283_final_gate_path.jpg" alt="Final - Gate, Path, Garden, Room" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Final Review</span>
-                    <h3>Gate, Path, Garden, Room &mdash; Final</h3>
-                    <p>Refined iteration of the spatial sequence, resolving the relationships between threshold, circulation, landscape, and shelter into a cohesive architectural proposition.</p>
-                    <div class="project-meta">
-                        <span>Mixed Media</span>
-                        <span>Final</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ARCH 202 Design Skills Section -->
-    <section class="section projects-section" id="design-skills">
-        <div class="container">
-            <p class="section-label">Studio 04 &mdash; ARCH 202 &mdash; Design Skills</p>
-            <h2 class="section-title">Foundations of Architectural Representation</h2>
-            <p class="section-intro">
-                This course transformed my perception of the built environment, highlighting the minuscule 
-                architectural details that many overlook. By engaging with techniques like orthographic and 
-                paraline projection, color media, and physical model making, I came to understand how aesthetic 
-                beauty can coexist within a structurally sound, livable space.
-            </p>
-        </div>
-
-        <div class="projects-grid">
-            <!-- Assignment 01 -->
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch202_01a_line_tone_color.jpg" alt="Line, Tone, Color, Perception - Sheet 1" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 01</span>
-                    <h3>Line, Tone, Color, Perception</h3>
-                    <p>Explorations in graphite and colored pencil examining fundamental elements of visual perception and architectural representation.</p>
-                    <div class="project-meta">
-                        <span>Graphite &amp; Colored Pencil</span>
-                        <span>11" x 17"</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch202_01b_line_tone_color.jpg" alt="Line, Tone, Color, Perception - Sheet 2" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 01 (cont.)</span>
-                    <h3>Line, Tone, Color, Perception</h3>
-                    <p>Further investigations into how line weight, tonal value, and color interact to create depth and spatial understanding.</p>
-                    <div class="project-meta">
-                        <span>Graphite &amp; Colored Pencil</span>
-                        <span>11" x 14"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Assignment 02 -->
-            <div class="project-card" data-category="digital">
-                <div class="project-images">
-                    <img src="images/arch202_02a_analytical_diagrams.jpg" alt="Analytical Diagrams - Digital" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 02</span>
-                    <h3>Analytical Diagrams</h3>
-                    <p>Digital diagramming exploring architectural analysis through abstraction. Translating spatial relationships into clear visual communication.</p>
-                    <div class="project-meta">
-                        <span>Adobe Illustrator</span>
-                        <span>11" x 17"</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/arch202_02b_analytical_diagrams_model.jpg" alt="Analytical Diagrams - Physical Model" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 02 (Model)</span>
-                    <h3>Analytical Diagrams &mdash; Physical Model</h3>
-                    <p>Three-dimensional interpretation of analytical diagrams, translating 2D analysis into a physical cardboard and paper model.</p>
-                    <div class="project-meta">
-                        <span>Paper &amp; Cardboard</span>
-                        <span>10" x 8" x 4"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Assignment 03 -->
-            <div class="project-card wide" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch202_03_orthographic_i.jpg" alt="Orthographic I" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 03</span>
-                    <h3>Orthographic I</h3>
-                    <p>Plan, section, and elevation drawings rendered in graphite. Understanding how buildings are documented through precise orthographic projection.</p>
-                    <div class="project-meta">
-                        <span>Graphite</span>
-                        <span>19" x 25"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Assignment 04 -->
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch202_04_orthographic_ii.jpg" alt="Orthographic II" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 04</span>
-                    <h3>Orthographic II</h3>
-                    <p>Advanced orthographic projection exploring more complex building forms and the relationship between plan and elevation.</p>
-                    <div class="project-meta">
-                        <span>Graphite</span>
-                        <span>14" x 11"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Assignment 05 -->
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch202_05_paraline_i.jpg" alt="Paraline Projection I" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 05</span>
-                    <h3>Paraline Projection I</h3>
-                    <p>Axonometric and isometric drawings combining graphite precision with colored pencil to reveal three-dimensional spatial relationships.</p>
-                    <div class="project-meta">
-                        <span>Graphite &amp; Colored Pencil</span>
-                        <span>18" x 24"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Assignment 06 -->
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch202_06_perspective_i.jpg" alt="Perspective Projection I" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 06</span>
-                    <h3>Perspective Projection I</h3>
-                    <p>Perspective drawing enriched with paper collage, bringing depth and materiality to architectural visualization through mixed media.</p>
-                    <div class="project-meta">
-                        <span>Graphite, Colored Pencil &amp; Paper Collage</span>
-                        <span>18" x 24"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Assignment 07 -->
-            <div class="project-card" data-category="digital">
-                <div class="project-images">
-                    <img src="images/arch202_07_orthographic_iii_autocad.jpg" alt="Orthographic III - AutoCAD" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 07</span>
-                    <h3>Orthographic Projection III</h3>
-                    <p>Transitioning from hand to digital: precise orthographic drawings produced in AutoCAD, bridging traditional skills with industry-standard tools.</p>
-                    <div class="project-meta">
-                        <span>AutoCAD</span>
-                        <span>18" x 24"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Assignment 08 -->
-            <div class="project-card" data-category="digital">
-                <div class="project-images">
-                    <img src="images/arch202_08_digital_collage.jpg" alt="Digital Collage" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 08</span>
-                    <h3>Digital Collage</h3>
-                    <p>Compositing imagery in Photoshop to create evocative architectural narratives through layering, texture, and digital manipulation.</p>
-                    <div class="project-meta">
-                        <span>Adobe Photoshop</span>
-                        <span>11" x 17"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Assignment 09 -->
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/arch202_09_paraline_ii.jpg" alt="Paraline Projection II" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Assignment 09</span>
-                    <h3>Paraline Projection II</h3>
-                    <p>Advanced paraline drawing in graphite demonstrating refined technique and deeper understanding of three-dimensional representation.</p>
-                    <div class="project-meta">
-                        <span>Graphite</span>
-                        <span>14" x 14"</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Studio / Portfolio 2 Section -->
-    <section class="section projects-section contrast-section" id="studio">
-        <div class="container">
-            <p class="section-label">Studio 05 &mdash; Architecture Studio</p>
-            <h2 class="section-title">Design Studio &mdash; From Concept to Model</h2>
-            <p class="section-intro">
-                Studio coursework ranging from photographic composition and diagramming to 
-                physical model building, city design, and live-work structures. These projects explore 
-                materiality, light, spatial sequence, and the relationship between people and the built environment.
-            </p>
-        </div>
-
-        <div class="projects-grid">
-            <!-- Framed Composition -->
-            <div class="project-card" data-category="photography">
-                <div class="project-images">
-                    <img src="images/p2_framed_composition.jpg" alt="Framed Composition" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Photography</span>
-                    <h3>Framed Composition</h3>
-                    <p>De-objectifying everyday imagery through careful framing and composition, rendering objects practically unrecognizable and unique in their own way.</p>
-                    <div class="project-meta">
-                        <span>Photography</span>
-                        <span>2024</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Diagramming -->
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/p2_diagramming.jpg" alt="Diagramming" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Analytical</span>
-                    <h3>Diagramming</h3>
-                    <p>Exploring intricate structural details through stippling and cross-hatching on transparent paper, reimagining how objects are perceived.</p>
-                    <div class="project-meta">
-                        <span>Transparent Paper &amp; Markers</span>
-                        <span>14" x 17"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Surface-Plane -->
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/p2_surface_plane.jpg" alt="Surface-Plane" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Model Building</span>
-                    <h3>Surface-Plane</h3>
-                    <p>Exploring the dynamics of surface planes through triangular forms, creating a sense of movement with floating elements that evoke balance and tension.</p>
-                    <div class="project-meta">
-                        <span>Bristol &amp; Applicator Sticks</span>
-                        <span>7" x 3"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Light Box -->
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/p2_light_box.jpg" alt="Light Box" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Model Building</span>
-                    <h3>Light Box</h3>
-                    <p>Examining how light transforms space. A sun-shaped cutout casts light while purple paper behind a Bristol moon creates atmospheric color &mdash; demonstrating light's impact on the built environment.</p>
-                    <div class="project-meta">
-                        <span>Cardboard, Bristol &amp; Construction Paper</span>
-                        <span>8" x 9" x 4"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Site Integration -->
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/p2_site_integration.jpg" alt="Site Integration" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Model Building</span>
-                    <h3>Site Integration</h3>
-                    <p>Intentional structure placement with a sun-lit pathway, light box on a hill, and applicator sticks symbolizing trees &mdash; integrating architecture with landscape.</p>
-                    <div class="project-meta">
-                        <span>Chipboard &amp; Cardboard</span>
-                        <span>12" x 24"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Long Span -->
-            <div class="project-card wide" data-category="model">
-                <div class="project-images">
-                    <img src="images/p2_long_span.jpg" alt="Long Span Bridge" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Collaboration &bull; Model Building</span>
-                    <h3>Long Span</h3>
-                    <p>A functional 3-foot bridge built entirely from applicator sticks. The hexagonal base piece was replicated and connected to create a structurally sound, aesthetically cohesive span capable of rolling a basketball across.</p>
-                    <div class="project-meta">
-                        <span>Applicator Sticks</span>
-                        <span>3 ft span</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- [RE] Defining City -->
-            <div class="project-card wide" data-category="model">
-                <div class="project-images">
-                    <img src="images/p2_redefining_city.jpg" alt="[RE]Defining City - Cataracta" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Collaboration &bull; Urban Design</span>
-                    <h3>[RE] Defining City &mdash; Cataracta</h3>
-                    <p>A sustainable rainforest city where humans and animals coexist. Featuring eco-friendly homes, treehouses, gondola systems, hydroponic farming, and wind/hydro turbines. Complete with map, diorama, and physical model.</p>
-                    <div class="project-meta">
-                        <span>Bristol, Construction Paper, Wood &amp; Cardboard</span>
-                        <span>Map + Model + Diorama</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Live-Work-Share -->
-            <div class="project-card" data-category="model">
-                <div class="project-images">
-                    <img src="images/p2_live_work_share.jpg" alt="Live-Work-Share" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Model Building</span>
-                    <h3>Live &mdash; Work &mdash; Share</h3>
-                    <p>A to-scale live-work structure featuring an innovative triangular solar panel walkway, open gable roof, and pyramidal side roofs &mdash; designed for living, working, and sharing with loved ones.</p>
-                    <div class="project-meta">
-                        <span>Basswood, Bristol &amp; Applicator Sticks</span>
-                        <span>4" x 7"</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Sketchbook -->
-            <div class="project-card" data-category="hand">
-                <div class="project-images">
-                    <img src="images/p2_sketchbook.jpg" alt="Little Black Sketchbook" loading="lazy">
-                </div>
-                <div class="project-info">
-                    <span class="project-tag">Personal</span>
-                    <h3>Little Black Sketchbook</h3>
-                    <p>My most prized possession. I take it everywhere &mdash; whenever I see something interesting, I sketch it. I'm more likely to remember the beauty of a place I have drawn than simply photographed.</p>
-                    <div class="project-meta">
-                        <span>Pen &amp; Paper</span>
-                        <span>6" x 4" &mdash; Ongoing</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ARH 314 Research Section -->
-    <section class="section projects-section" id="research">
-        <div class="container">
-            <p class="section-label">ARH 314 &mdash; Art History</p>
-            <h2 class="section-title">Architectural Research &amp; Writing</h2>
-            <p class="section-intro">
-                A scholarly analysis of Rani Ki Vav, the 11th-century "Queen's Stepwell" in Gujarat, India. 
-                This research paper examines how the principal sculptural forms, religious context, and site 
-                converge to celebrate femininity, solidify beauty standards, and define the roles of women 
-                in Indian society &mdash; connecting art history to questions of power, identity, and architectural purpose.
-            </p>
-        </div>
-
-        <div class="projects-grid">
-            <div class="project-card wide">
-                <div class="project-info" style="padding: 2.5rem 2rem;">
-                    <span class="project-tag">Research Paper</span>
-                    <h3>Rani Ki Vav &mdash; The Queen's Stepwell</h3>
-                    <p>
-                        Built in 1063 CE by Queen Udayamati as a memorial to King Bhimdev I, Rani Ki Vav is an 
-                        "inverted temple" descending seven levels into the earth in the M&#257;ru-Gurjara architectural style. 
-                        My paper argues that the stepwell's commissioning by a widowed queen, its imagery of apsarās 
-                        and celestial women, and its location on the sacred Saraswati River together create a powerful 
-                        statement about women's agency in medieval Indian architecture.
-                    </p>
-                    <p style="margin-top: 0.75rem;">
-                        The comparative analysis places Rani Ki Vav alongside the Kailasa Temple (8th c.) and 
-                        Jagannath Temple (12th c.) to demonstrate how architecture achieves unity through different 
-                        means &mdash; from water access and pilgrimage to carved cliffside excavation &mdash; while 
-                        sharing a common purpose of bringing communities together.
-                    </p>
-                    <div class="project-meta">
-                        <span>ARH 314 &bull; University of Oregon</span>
-                        <span>Fall 2025</span>
-                        <span>11 Pages &bull; 15+ Sources</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Cultural Publication Section -->
-    <section class="section zine-section" id="culture">
-        <div class="container">
-            <p class="section-label">Publication Design &mdash; Cultural Storytelling</p>
-            <h2 class="section-title">Bottu Mag: The South Asian Zine</h2>
-            <p class="section-intro">
-                Created for SACA's Utsav programme, <em>Bottu Mag</em> is a creative exploration of cultural identity.
-                It serves as both a personal artistic journey and an educational platform designed to connect
-                students with the rich history, everyday rituals, and vibrant arts of South Asian heritage.
-            </p>
-        </div>
-
-        <div class="zine-showcase">
-            <div class="zine-cover-card">
-                <img class="zine-cover-art" src="images/bottu_mag_cover.jpg" alt="Bottu Mag — cover / first page" loading="lazy">
-                <div class="zine-cover-text">
-                    <p class="zine-cover-label">The South Asian Zine</p>
-                    <h3>Bottu</h3>
-                    <p>
-                        The bottu is more than a mark; it is a gateway. This magazine reclaims a symbol of memory,
-                        identity, and cultural pride while inviting readers to truly see South Asian culture.
-                    </p>
-                    <a href="https://acrobat.adobe.com/id/urn:aaid:sc:US:9816cf9b-4ea4-4df4-b3f0-7a9cad61fbe1" target="_blank" rel="noopener" class="btn btn-primary zine-link">View Magazine</a>
-                </div>
-            </div>
-
-            <div class="zine-content-card">
-                <span class="project-tag">Editorial Strategy &bull; Illustration &bull; Visual Identity</span>
-                <h3>A publication that turns heritage into an accessible design experience</h3>
-                <p>
-                    The magazine translates cultural memory into a student-facing resource: part art book, part guide,
-                    and part invitation. Across its pages, personal essays sit beside illustrated explainers, food spreads,
-                    architectural research, and social observations that make South Asian culture feel tactile and alive.
-                </p>
-
-                <div class="zine-skills">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <span class="course-num">01</span>
                     <div>
-                        <strong>Employer-facing skills</strong>
-                        <span>Publication layout, visual systems, copywriting, cultural research, illustration, art direction, and audience-aware communication.</span>
-                    </div>
-                    <div>
-                        <strong>Community purpose</strong>
-                        <span>Distributed as an Utsav resource to help participants learn, share, and celebrate South Asian culture beyond the event.</span>
+                        <h2 class="course-title">ARCH 383: Market Hall</h2>
+                        <span class="course-term">Fall Term &middot; 2nd Year</span>
                     </div>
                 </div>
-
-                <div class="zine-topic-grid" aria-label="Bottu Mag content themes">
-                    <span>Identity essays</span>
-                    <span>Cuisine across South Asia</span>
-                    <span>Spill the Chai</span>
-                    <span>Eating with hands</span>
-                    <span>Jewelry &amp; fashion</span>
-                    <span>Westernization</span>
-                    <span>Architecture precedents</span>
-                    <span>Unspoken rules</span>
-                    <span>Ramadan reflections</span>
-                    <span>Urdu dialogue</span>
-                    <span>Bhaiya / sibling bonds</span>
-                    <span>Nani's lessons</span>
+                <p class="course-intro">Design a market hall on the Eugene riverfront &mdash; a public threshold between the 5th Street Market district and the Willamette River.</p>
+                <div class="course-detail">
+                    <div class="course-detail-item"><span>Professor</span><strong>Jim Givens</strong></div>
+                    <div class="course-detail-item"><span>Objective</span><strong>Design a market hall on the Eugene riverfront.</strong></div>
+                    <div class="course-detail-item"><span>Grade</span><strong>Pass with commendation</strong></div>
+                    <div class="course-detail-item"><span>Award</span><strong>Won Best Design Project</strong></div>
                 </div>
-
-                <div class="project-meta">
-                    <span>Magazine / Zine</span>
-                    <span>SACA Utsav</span>
-                    <span>28 Pages</span>
-                    <span>Student Resource</span>
+                <div class="resume-actions" style="margin: 1.8rem 0 0;">
+                    <a href="images/arch383/arch383-poster.pdf" download class="btn btn-solid on-dark">Download Poster</a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card wide" data-src="images/arch383/arch383-05-me-poster.jpg" data-cap="Rashmi Bhatia with her final ARCH 383 poster">
+                        <div class="project-images"><img src="images/arch383/arch383-05-me-poster.jpg" alt="Rashmi Bhatia presenting the ARCH 383 market hall poster" loading="lazy"></div>
+                        <div class="project-info"><span class="project-tag">Final Pinup</span><h3>Me &amp; My Poster</h3><div class="project-meta"><span>ARCH 383</span><span>Final Review</span></div></div>
+                    </article>
+                    <article class="project-card" data-src="images/arch383/arch383-06-midterm.jpg" data-cap="Midterm review">
+                        <div class="project-images"><img src="images/arch383/arch383-06-midterm.jpg" alt="Midterm review of the market hall" loading="lazy"></div>
+                        <div class="project-info"><span class="project-tag">Midterm</span><h3>Midterm Review</h3><div class="project-meta"><span>ARCH 383</span></div></div>
+                    </article>
+                    <article class="project-card" data-src="images/arch383/arch383-03-final-review.jpg" data-cap="Final review">
+                        <div class="project-images"><img src="images/arch383/arch383-03-final-review.jpg" alt="Final review of the ARCH 383 market hall" loading="lazy"></div>
+                        <div class="project-info"><span class="project-tag">Final Review</span><h3>Final Review</h3><div class="project-meta"><span>ARCH 383</span></div></div>
+                    </article>
+                    <article class="project-card" data-src="images/arch383/arch383-02-final-crit.jpg" data-cap="Final critique board">
+                        <div class="project-images"><img src="images/arch383/arch383-02-final-crit.jpg" alt="Final critique board" loading="lazy"></div>
+                        <div class="project-info"><span class="project-tag">Final Critique</span><h3>Critique Board</h3><div class="project-meta"><span>ARCH 383</span></div></div>
+                    </article>
+                    <article class="project-card" data-src="images/arch383/arch383-01-model.jpg" data-cap="1/16 scale physical model">
+                        <div class="project-images"><img src="images/arch383/arch383-01-model.jpg" alt="1/16 scale physical model" loading="lazy"></div>
+                        <div class="project-info"><span class="project-tag">Model</span><h3>Physical Model</h3><div class="project-meta"><span>1/16 Scale</span></div></div>
+                    </article>
+                    <article class="project-card" data-src="images/arch383/arch383-04-massing.webp" data-cap="Massing model study">
+                        <div class="project-images"><img src="images/arch383/arch383-04-massing.webp" alt="Massing model study" loading="lazy"></div>
+                        <div class="project-info"><span class="project-tag">Study</span><h3>Massing Model</h3><div class="project-meta"><span>Digital</span></div></div>
+                    </article>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Fine Art Section -->
-    <section class="section projects-section" id="fine-art">
+    <!-- ARCH 284 -->
+    <section class="course-section" id="arch284-studio">
+        <div class="container">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <span class="course-num">02</span>
+                    <div>
+                        <h2 class="course-title">ARCH 284: Foothills Field Institute</h2>
+                        <span class="course-term">Spring Term &middot; 1st Year</span>
+                    </div>
+                </div>
+                <p class="course-intro">An integrated building proposal &mdash; a public biology research center for students and teachers sited in the foothills, resolving program through a butterfly roof, rooftop garden, and reworked circulation.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card" data-src="images/arch284_photo_a.jpg" data-cap="Foothills Field Institute — Midterm pinup, photo 01"><div class="project-images"><img src="images/arch284_photo_a.jpg" alt="Foothills Field Institute midterm pinup photo 01" loading="lazy"></div><div class="project-info"><span class="project-tag">Midterm Pinup</span><h3>Photo 01</h3><div class="project-meta"><span>Mixed Media</span><span>Midterm</span></div></div></article>
+                    <article class="project-card" data-src="images/arch284_photo_b.jpg" data-cap="Foothills Field Institute — Midterm pinup, photo 02"><div class="project-images"><img src="images/arch284_photo_b.jpg" alt="Foothills Field Institute midterm pinup photo 02" loading="lazy"></div><div class="project-info"><span class="project-tag">Midterm Pinup</span><h3>Photo 02</h3><div class="project-meta"><span>Mixed Media</span><span>Midterm</span></div></div></article>
+                    <article class="project-card" data-src="images/arch284_photo_c.jpg" data-cap="Foothills Field Institute — Final pinup, photo 03"><div class="project-images"><img src="images/arch284_photo_c.jpg" alt="Foothills Field Institute final pinup photo 03" loading="lazy"></div><div class="project-info"><span class="project-tag">Final Pinup</span><h3>Photo 03</h3><div class="project-meta"><span>Mixed Media</span><span>Final</span></div></div></article>
+                    <article class="project-card wide doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Midterm Summary</span>
+                            <h3>Foothills Field Institute &mdash; Midterm Booklet</h3>
+                            <div class="project-meta"><span>ARCH 284 &bull; University of Oregon</span><span>11 Pages</span></div>
+                            <div class="doc-actions">
+                                <a href="images/arch284_midterm_summary.pdf" target="_blank" class="btn btn-solid on-dark">View Summary</a>
+                                <a href="images/arch284_midterm_summary.pdf" download class="btn on-dark">Download PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCH 283 -->
+    <section class="course-section" id="design-studio">
+        <div class="container">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <span class="course-num">03</span>
+                    <div>
+                        <h2 class="course-title">ARCH 283: Spatial Thinking</h2>
+                        <span class="course-term">Winter Term &middot; 1st Year</span>
+                    </div>
+                </div>
+                <p class="course-intro">This studio reframed architectural representation as an active method of spatial analysis &mdash; balancing precise hand drafting with explorations in charcoal, plaster, and mixed media.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card" data-src="images/arch283_hand_drawing.jpg" data-cap="Hand drawing studies"><div class="project-images"><img src="images/arch283_hand_drawing.jpg" alt="Hand drawing studies" loading="lazy"></div><div class="project-info"><span class="project-tag">Observational Drawing</span><h3>Hand Drawing Studies</h3><div class="project-meta"><span>Graphite</span><span>8.5&quot; x 11&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch283_01_seven_points.jpg" data-cap="Seven Points in Collaboration"><div class="project-images"><img src="images/arch283_01_seven_points.jpg" alt="Seven points in collaboration" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 01</span><h3>Seven Points in Collaboration</h3><div class="project-meta"><span>Micron Pen</span><span>11&quot; x 17&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch283_02_line_composition.jpg" data-cap="Line composition"><div class="project-images"><img src="images/arch283_02_line_composition.jpg" alt="Line composition" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 02</span><h3>Line Composition</h3><div class="project-meta"><span>Chipboard &amp; Cardstock</span><span>7&quot; x 7&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch283_03_plane.jpg" data-cap="Plane study"><div class="project-images"><img src="images/arch283_03_plane.jpg" alt="Plane study" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 03</span><h3>Plane</h3><div class="project-meta"><span>Paper &amp; Cardboard</span><span>7&quot; x 7&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch283_04_canopy.jpg" data-cap="Canopy"><div class="project-images"><img src="images/arch283_04_canopy.jpg" alt="Canopy" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 04</span><h3>Canopy</h3><div class="project-meta"><span>Mixed Media</span></div></div></article>
+                    <article class="project-card" data-src="images/arch283_04b_landform.jpg" data-cap="Landform"><div class="project-images"><img src="images/arch283_04b_landform.jpg" alt="Landform" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 04b</span><h3>Landform</h3><div class="project-meta"><span>Cardboard &amp; Foamboard</span><span>7&quot; x 7&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch283_05_mass_wall.jpg" data-cap="Mass — Inhibited Wall"><div class="project-images"><img src="images/arch283_05_mass_wall.jpg" alt="Mass inhibited wall" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 05</span><h3>Mass &mdash; Inhibited Wall</h3><div class="project-meta"><span>Plaster</span><span>4&quot; x 7&quot;</span></div></div></article>
+                    <article class="project-card wide" data-src="images/arch283_midterm_gate_path.jpg" data-cap="Midterm — Gate, Path, Garden, Room"><div class="project-images"><img src="images/arch283_midterm_gate_path.jpg" alt="Midterm gate path garden room" loading="lazy"></div><div class="project-info"><span class="project-tag">Midterm Review</span><h3>Gate, Path, Garden, Room</h3><div class="project-meta"><span>Mixed Media</span><span>Midterm</span></div></div></article>
+                    <article class="project-card wide" data-src="images/arch283_final_gate_path.jpg" data-cap="Final — Gate, Path, Garden, Room"><div class="project-images"><img src="images/arch283_final_gate_path.jpg" alt="Final gate path garden room" loading="lazy"></div><div class="project-info"><span class="project-tag">Final Review</span><h3>Gate, Path, Garden, Room &mdash; Final</h3><div class="project-meta"><span>Mixed Media</span><span>Final</span></div></div></article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCH 222 -->
+    <section class="course-section" id="arch222">
+        <div class="container">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <span class="course-num">04</span>
+                    <div>
+                        <h2 class="course-title">ARCH 222: Computer Graphics</h2>
+                        <span class="course-term">Winter Term &middot; 1st Year</span>
+                    </div>
+                </div>
+                <p class="course-intro">A workflow-focused studio bridging hand-crafted design and digital practice: Rhino modeling, Grasshopper parametric generation, laser-cut fabrication, and AI-assisted visualization.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card" data-src="images/arch222_m1_laser_cut.png" data-cap="Module 01 — Laser cut model"><div class="project-images"><img src="images/arch222_m1_laser_cut.png" alt="ARCH 222 module 1 laser cut" loading="lazy"></div><div class="project-info"><span class="project-tag">Module 01</span><h3>Digital Model &amp; Laser Cut</h3><div class="project-meta"><span>Rhino &amp; Laser Cutter</span></div></div></article>
+                    <article class="project-card" data-src="images/arch222_m2_grasshopper_fence.png" data-cap="Module 02 — Grasshopper fence"><div class="project-images"><img src="images/arch222_m2_grasshopper_fence.png" alt="ARCH 222 module 2 grasshopper fence" loading="lazy"></div><div class="project-info"><span class="project-tag">Module 02</span><h3>Grasshopper Fence Generation</h3><div class="project-meta"><span>Rhino + Grasshopper</span></div></div></article>
+                    <article class="project-card" data-src="images/arch222_m3_frames.png" data-cap="Module 03 — Digital frames"><div class="project-images"><img src="images/arch222_m3_frames.png" alt="ARCH 222 module 3 frames" loading="lazy"></div><div class="project-info"><span class="project-tag">Module 03</span><h3>Topography &amp; Digital Frames</h3><div class="project-meta"><span>Rhino &amp; Physical Models</span></div></div></article>
+                    <article class="project-card wide" data-src="images/arch222_m3_frames.png" data-cap="ARCH 222 digital frame study"><div class="project-images"><img src="images/arch222_m3_frames.png" alt="Digital frames and topography study" loading="lazy"></div><div class="project-info"><span class="project-tag">Module 04</span><h3>Studio Project &amp; Digital Visualization</h3><div class="project-meta"><span>Rhino Render &amp; Digital Methods</span></div></div></article>
+                    <article class="project-card wide doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Course Booklet</span>
+                            <h3>ARCH 222 &mdash; Full Course Booklet</h3>
+                            <div class="project-meta"><span>ARCH 222 &bull; University of Oregon</span><span>83 Pages</span></div>
+                            <div class="doc-actions">
+                                <a href="images/arch222_booklet.pdf" target="_blank" class="btn btn-solid on-dark">View Booklet</a>
+                                <a href="images/arch222_booklet.pdf" download class="btn on-dark">Download PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCH 450 Spatial Composition -->
+    <section class="course-section" id="spatial-composition">
+        <div class="container">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <span class="course-num">04</span>
+                    <div>
+                        <h2 class="course-title">ARCH 450: Spatial Composition</h2>
+                        <span class="course-term">Fall Term &middot; 2nd Year</span>
+                    </div>
+                </div>
+                <p class="course-intro">A study of form, space, and composition through reading, drawing, and making &mdash; grounded in precedent from Arnheim, Corbusier, Eisenman, and McKim, developed through spatial projects including The Proun.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card" data-src="images/spatial/spatial-01-hero-oblique.jpg" data-cap="Hero oblique view"><div class="project-images"><img src="images/spatial/spatial-01-hero-oblique.jpg" alt="Hero oblique view" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Photo</span><h3>Hero Oblique</h3><div class="project-meta"><span>Model Photography</span></div></div></article>
+                    <article class="project-card" data-src="images/spatial/spatial-02-front.jpg" data-cap="Front view"><div class="project-images"><img src="images/spatial/spatial-02-front.jpg" alt="Front view" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Photo</span><h3>Front View</h3><div class="project-meta"><span>Model Photography</span></div></div></article>
+                    <article class="project-card" data-src="images/spatial/spatial-03-back.jpg" data-cap="Back view"><div class="project-images"><img src="images/spatial/spatial-03-back.jpg" alt="Back view" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Photo</span><h3>Back View</h3><div class="project-meta"><span>Model Photography</span></div></div></article>
+                    <article class="project-card" data-src="images/spatial/spatial-04-side.jpg" data-cap="Side view"><div class="project-images"><img src="images/spatial/spatial-04-side.jpg" alt="Side view" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Photo</span><h3>Side View</h3><div class="project-meta"><span>Model Photography</span></div></div></article>
+                    <article class="project-card" data-src="images/spatial/spatial-05-top.jpg" data-cap="Top view"><div class="project-images"><img src="images/spatial/spatial-05-top.jpg" alt="Top view" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Photo</span><h3>Top View</h3><div class="project-meta"><span>Model Photography</span></div></div></article>
+                    <article class="project-card" data-src="images/spatial/spatial-06-high-oblique.jpg" data-cap="High oblique view"><div class="project-images"><img src="images/spatial/spatial-06-high-oblique.jpg" alt="High oblique view" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Photo</span><h3>High Oblique</h3><div class="project-meta"><span>Model Photography</span></div></div></article>
+                    <article class="project-card" data-src="images/spatial/spatial-07-perspective.jpg" data-cap="Perspective view"><div class="project-images"><img src="images/spatial/spatial-07-perspective.jpg" alt="Perspective view" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Photo</span><h3>Perspective</h3><div class="project-meta"><span>Model Photography</span></div></div></article>
+                    <article class="project-card" data-src="images/spatial/spatial-08-detail.jpg" data-cap="Detail view"><div class="project-images"><img src="images/spatial/spatial-08-detail.jpg" alt="Detail view" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Photo</span><h3>Detail View</h3><div class="project-meta"><span>Model Photography</span></div></div></article>
+                    <article class="project-card doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Project &mdash; The Proun</span>
+                            <h3>The Proun</h3>
+                            <div class="doc-actions"><a href="images/spatial/spatial-proun.pdf" target="_blank" class="btn btn-solid on-dark">View PDF</a><a href="images/spatial/spatial-proun.pdf" download class="btn on-dark">Download</a></div>
+                        </div>
+                    </article>
+                    <article class="project-card doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Project 1</span>
+                            <h3>Project 1</h3>
+                            <div class="doc-actions"><a href="images/spatial/spatial-project1.pdf" target="_blank" class="btn btn-solid on-dark">View PDF</a><a href="images/spatial/spatial-project1.pdf" download class="btn on-dark">Download</a></div>
+                        </div>
+                    </article>
+                    <article class="project-card doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Project 3</span>
+                            <h3>Project 3</h3>
+                            <div class="doc-actions"><a href="images/spatial/spatial-project3.pdf" target="_blank" class="btn btn-solid on-dark">View PDF</a><a href="images/spatial/spatial-project3.pdf" download class="btn on-dark">Download</a></div>
+                        </div>
+                    </article>
+                    <article class="project-card doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Sketchbook</span>
+                            <h3>Sketchbook Submission</h3>
+                            <div class="doc-actions"><a href="images/spatial/spatial-sketchbook.pdf" target="_blank" class="btn btn-solid on-dark">View PDF</a><a href="images/spatial/spatial-sketchbook.pdf" download class="btn on-dark">Download</a></div>
+                        </div>
+                    </article>
+                    <article class="project-card doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Model Views</span>
+                            <h3>Final Model Photo Views</h3>
+                            <div class="doc-actions"><a href="images/spatial/spatial-model-views.pdf" target="_blank" class="btn btn-solid on-dark">View PDF</a><a href="images/spatial/spatial-model-views.pdf" download class="btn on-dark">Download</a></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCH 470 Building Construction -->
+    <section class="course-section" id="building-construction">
+        <div class="container">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <span class="course-num">04</span>
+                    <div>
+                        <h2 class="course-title">ARCH 470: Building Construction</h2>
+                        <span class="course-term">Fall Term &middot; 2nd Year</span>
+                    </div>
+                </div>
+                <p class="course-intro">A construction study &mdash; from wall, floor, and foundation details to full floor plans and a structural axon &mdash; documenting how a small structure is detailed, framed, and built.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card" data-src="images/construction/construction-first-floor-plan.png" data-cap="First floor plan"><div class="project-images"><img src="images/construction/construction-first-floor-plan.png" alt="First floor plan" loading="lazy"></div><div class="project-info"><span class="project-tag">Floor Plan</span><h3>First Floor Plan</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                    <article class="project-card" data-src="images/construction/construction-second-floor-plan.png" data-cap="Second floor plan"><div class="project-images"><img src="images/construction/construction-second-floor-plan.png" alt="Second floor plan" loading="lazy"></div><div class="project-info"><span class="project-tag">Floor Plan</span><h3>Second Floor Plan</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                    <article class="project-card" data-src="images/construction/construction-roof-wall.png" data-cap="Roof-wall detail"><div class="project-images"><img src="images/construction/construction-roof-wall.png" alt="Roof wall detail" loading="lazy"></div><div class="project-info"><span class="project-tag">Detail</span><h3>Roof&ndash;Wall Detail</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                    <article class="project-card" data-src="images/construction/construction-floor-wall.png" data-cap="Floor-wall detail"><div class="project-images"><img src="images/construction/construction-floor-wall.png" alt="Floor wall detail" loading="lazy"></div><div class="project-info"><span class="project-tag">Detail</span><h3>Floor&ndash;Wall Detail</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                    <article class="project-card" data-src="images/construction/construction-foundation-wall.png" data-cap="Foundation-wall detail"><div class="project-images"><img src="images/construction/construction-foundation-wall.png" alt="Foundation wall detail" loading="lazy"></div><div class="project-info"><span class="project-tag">Detail</span><h3>Foundation&ndash;Wall Detail</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                    <article class="project-card" data-src="images/construction/construction-structural-axon.png" data-cap="Structural axon"><div class="project-images"><img src="images/construction/construction-structural-axon.png" alt="Structural axon" loading="lazy"></div><div class="project-info"><span class="project-tag">Axonometric</span><h3>Structural Axon</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                    <article class="project-card" data-src="images/construction/construction-peelaway-annotated.png" data-cap="Peelaway bay annotated"><div class="project-images"><img src="images/construction/construction-peelaway-annotated.png" alt="Peelaway bay annotated" loading="lazy"></div><div class="project-info"><span class="project-tag">3D Study</span><h3>Peelaway Bay &mdash; Annotated</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                    <article class="project-card" data-src="images/construction/construction-peelaway-3d.png" data-cap="Peelaway bay 3D"><div class="project-images"><img src="images/construction/construction-peelaway-3d.png" alt="Peelaway bay 3D" loading="lazy"></div><div class="project-info"><span class="project-tag">3D Study</span><h3>Peelaway Bay &mdash; 3D</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                    <article class="project-card wide doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Final Report</span>
+                            <h3>Final Report &mdash; Hana &amp; Rashmi</h3>
+                            <div class="project-meta"><span>ARCH 470 &bull; University of Oregon</span></div>
+                            <div class="doc-actions"><a href="images/construction/construction-final-report.pdf" target="_blank" class="btn btn-solid on-dark">View Report</a><a href="images/construction/construction-final-report.pdf" download class="btn on-dark">Download PDF</a></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCH 202 -->
+    <section class="course-section" id="design-skills">
+        <div class="container">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <div>
+                        <h2 class="course-title">ARCH 202: Design Skills</h2>
+                        <span class="course-term">Foundations of Architectural Representation</span>
+                    </div>
+                </div>
+                <p class="course-intro">Orthographic and paraline projection, color media, and physical model making &mdash; how aesthetic beauty coexists within a structurally sound, livable space.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card" data-src="images/arch202_01a_line_tone_color.jpg" data-cap="Line, Tone, Color, Perception — Sheet 1"><div class="project-images"><img src="images/arch202_01a_line_tone_color.jpg" alt="Line tone color perception sheet 1" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 01</span><h3>Line, Tone, Color, Perception</h3><div class="project-meta"><span>Graphite &amp; Colored Pencil</span><span>11&quot; x 17&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_01b_line_tone_color.jpg" data-cap="Line, Tone, Color, Perception — Sheet 2"><div class="project-images"><img src="images/arch202_01b_line_tone_color.jpg" alt="Line tone color perception sheet 2" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 01 (cont.)</span><h3>Line, Tone, Color, Perception</h3><div class="project-meta"><span>Graphite &amp; Colored Pencil</span><span>11&quot; x 14&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_02a_analytical_diagrams.jpg" data-cap="Analytical diagrams — digital"><div class="project-images"><img src="images/arch202_02a_analytical_diagrams.jpg" alt="Analytical diagrams digital" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 02</span><h3>Analytical Diagrams</h3><div class="project-meta"><span>Adobe Illustrator</span><span>11&quot; x 17&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_02b_analytical_diagrams_model.jpg" data-cap="Analytical diagrams — physical model"><div class="project-images"><img src="images/arch202_02b_analytical_diagrams_model.jpg" alt="Analytical diagrams physical model" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 02 (Model)</span><h3>Analytical Diagrams &mdash; Model</h3><div class="project-meta"><span>Paper &amp; Cardboard</span></div></div></article>
+                    <article class="project-card wide" data-src="images/arch202_03_orthographic_i.jpg" data-cap="Orthographic I"><div class="project-images"><img src="images/arch202_03_orthographic_i.jpg" alt="Orthographic I" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 03</span><h3>Orthographic I</h3><div class="project-meta"><span>Graphite</span><span>19&quot; x 25&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_04_orthographic_ii.jpg" data-cap="Orthographic II"><div class="project-images"><img src="images/arch202_04_orthographic_ii.jpg" alt="Orthographic II" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 04</span><h3>Orthographic II</h3><div class="project-meta"><span>Graphite</span><span>14&quot; x 11&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_05_paraline_i.jpg" data-cap="Paraline Projection I"><div class="project-images"><img src="images/arch202_05_paraline_i.jpg" alt="Paraline projection I" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 05</span><h3>Paraline Projection I</h3><div class="project-meta"><span>Graphite &amp; Colored Pencil</span><span>18&quot; x 24&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_06_perspective_i.jpg" data-cap="Perspective Projection I"><div class="project-images"><img src="images/arch202_06_perspective_i.jpg" alt="Perspective projection I" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 06</span><h3>Perspective Projection I</h3><div class="project-meta"><span>Graphite, Pencil &amp; Collage</span><span>18&quot; x 24&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_07_orthographic_iii_autocad.jpg" data-cap="Orthographic III — AutoCAD"><div class="project-images"><img src="images/arch202_07_orthographic_iii_autocad.jpg" alt="Orthographic III AutoCAD" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 07</span><h3>Orthographic Projection III</h3><div class="project-meta"><span>AutoCAD</span><span>18&quot; x 24&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_08_digital_collage.jpg" data-cap="Digital collage"><div class="project-images"><img src="images/arch202_08_digital_collage.jpg" alt="Digital collage" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 08</span><h3>Digital Collage</h3><div class="project-meta"><span>Adobe Photoshop</span><span>11&quot; x 17&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/arch202_09_paraline_ii.jpg" data-cap="Paraline Projection II"><div class="project-images"><img src="images/arch202_09_paraline_ii.jpg" alt="Paraline projection II" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 09</span><h3>Paraline Projection II</h3><div class="project-meta"><span>Graphite</span><span>14&quot; x 14&quot;</span></div></div></article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Studio / From Concept to Model -->
+    <section class="course-section" id="studio">
+        <div class="container">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <div>
+                        <h2 class="course-title">Studio: From Concept to Model</h2>
+                        <span class="course-term">Models &middot; Photography &middot; City &middot; Live-Work</span>
+                    </div>
+                </div>
+                <p class="course-intro">Photographic composition, diagramming, physical model building, city design, and live-work structures &mdash; exploring materiality, light, and spatial sequence.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card" data-src="images/p2_framed_composition.jpg" data-cap="Framed composition"><div class="project-images"><img src="images/p2_framed_composition.jpg" alt="Framed composition" loading="lazy"></div><div class="project-info"><span class="project-tag">Photography</span><h3>Framed Composition</h3><div class="project-meta"><span>Photography</span><span>2024</span></div></div></article>
+                    <article class="project-card" data-src="images/p2_diagramming.jpg" data-cap="Diagramming"><div class="project-images"><img src="images/p2_diagramming.jpg" alt="Diagramming" loading="lazy"></div><div class="project-info"><span class="project-tag">Analytical</span><h3>Diagramming</h3><div class="project-meta"><span>Transparent Paper &amp; Markers</span><span>14&quot; x 17&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/p2_surface_plane.jpg" data-cap="Surface-plane"><div class="project-images"><img src="images/p2_surface_plane.jpg" alt="Surface plane" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Building</span><h3>Surface-Plane</h3><div class="project-meta"><span>Bristol &amp; Sticks</span><span>7&quot; x 3&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/p2_light_box.jpg" data-cap="Light box"><div class="project-images"><img src="images/p2_light_box.jpg" alt="Light box" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Building</span><h3>Light Box</h3><div class="project-meta"><span>Cardboard, Bristol &amp; Paper</span><span>8&quot; x 9&quot; x 4&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/p2_site_integration.jpg" data-cap="Site integration"><div class="project-images"><img src="images/p2_site_integration.jpg" alt="Site integration" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Building</span><h3>Site Integration</h3><div class="project-meta"><span>Chipboard &amp; Cardboard</span><span>12&quot; x 24&quot;</span></div></div></article>
+                    <article class="project-card wide" data-src="images/p2_long_span.jpg" data-cap="Long span bridge"><div class="project-images"><img src="images/p2_long_span.jpg" alt="Long span bridge" loading="lazy"></div><div class="project-info"><span class="project-tag">Collaboration &bull; Model</span><h3>Long Span</h3><div class="project-meta"><span>Applicator Sticks</span><span>3 ft span</span></div></div></article>
+                    <article class="project-card wide" data-src="images/p2_redefining_city.jpg" data-cap="[RE]Defining City — Cataracta"><div class="project-images"><img src="images/p2_redefining_city.jpg" alt="Redefining city Cataracta" loading="lazy"></div><div class="project-info"><span class="project-tag">Collaboration &bull; Urban Design</span><h3>[RE] Defining City &mdash; Cataracta</h3><div class="project-meta"><span>Bristol, Wood &amp; Cardboard</span><span>Map + Model + Diorama</span></div></div></article>
+                    <article class="project-card" data-src="images/p2_live_work_share.jpg" data-cap="Live-work-share"><div class="project-images"><img src="images/p2_live_work_share.jpg" alt="Live work share" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Building</span><h3>Live &mdash; Work &mdash; Share</h3><div class="project-meta"><span>Basswood, Bristol &amp; Sticks</span><span>4&quot; x 7&quot;</span></div></div></article>
+                    <article class="project-card" data-src="images/p2_sketchbook.jpg" data-cap="Little Black Sketchbook"><div class="project-images"><img src="images/p2_sketchbook.jpg" alt="Little black sketchbook" loading="lazy"></div><div class="project-info"><span class="project-tag">Personal</span><h3>Little Black Sketchbook</h3><div class="project-meta"><span>Pen &amp; Paper</span><span>6&quot; x 4&quot; &mdash; Ongoing</span></div></div></article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARH 314 -->
+    <section class="course-section" id="research">
+        <div class="container">
+            <div class="course-head">
+                <div class="course-title-row">
+                    <div>
+                        <h2 class="course-title">ARH 314: Research &amp; Writing</h2>
+                        <span class="course-term">Rani Ki Vav &mdash; The Queen&rsquo;s Stepwell</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="course-body">
+                <div class="projects-grid">
+                    <article class="project-card wide doc-card">
+                        <div class="project-info">
+                            <span class="project-tag">Research Paper</span>
+                            <h3>Rani Ki Vav &mdash; The Queen&rsquo;s Stepwell</h3>
+                            <p>Built in 1063 CE by Queen Udayamati, Rani Ki Vav is an &ldquo;inverted temple&rdquo; descending seven levels into the earth. My paper argues the stepwell&rsquo;s commissioning by a widowed queen and its imagery of apsar&#257;s create a powerful statement about women&rsquo;s agency in medieval Indian architecture.</p>
+                            <div class="project-meta"><span>ARH 314 &bull; University of Oregon</span><span>Fall 2025</span><span>11 Pages</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PERSONAL PROJECTS -->
+    <section class="section light-section" id="personal">
+        <div class="container">
+            <div class="light-head">
+                <p class="section-label">Personal Projects</p>
+                <h2 class="huge-heading">Personal Projects</h2>
+            </div>
+            <div class="zine-showcase">
+                <div class="zine-cover-card">
+                    <a class="zine-cover-art-link" href="images/bottu-magazine.pdf" target="_blank" rel="noopener" aria-label="Open Bottu magazine PDF">
+                        <img class="zine-cover-art" src="images/bottu_mag_cover.jpg" alt="Download Bottu Mag — the South Asian zine" loading="lazy">
+                    </a>
+                    <div class="zine-cover-text">
+                        <p class="zine-cover-label">The South Asian Zine</p>
+                        <h3><a href="images/bottu-magazine.pdf" target="_blank" rel="noopener">Bottu</a></h3>
+                        <p>The bottu is more than a mark; it is a gateway &mdash; reclaiming a symbol of memory, identity, and cultural pride.</p>
+                        <div class="zine-actions">
+                            <a href="images/bottu-magazine.pdf" target="_blank" rel="noopener" class="btn btn-solid on-dark">View Magazine</a>
+                            <a href="images/bottu-magazine.pdf" download="Bottu-Magazine.pdf" class="btn on-dark">Download PDF</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="zine-content-card">
+                    <span class="project-tag" style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;">Editorial Strategy &bull; Illustration &bull; Visual Identity</span>
+                    <h3>A publication that turns heritage into an accessible design experience</h3>
+                    <p>The magazine translates cultural memory into a student-facing resource: part art book, part guide, part invitation. Personal essays sit beside illustrated explainers, food spreads, and architectural research.</p>
+                    <div class="zine-skills">
+                        <div><strong>Employer-facing skills</strong><span>Publication layout, visual systems, copywriting, cultural research, illustration, and art direction.</span></div>
+                        <div><strong>Community purpose</strong><span>Distributed as an Utsav resource to help participants learn, share, and celebrate South Asian culture.</span></div>
+                    </div>
+                    <div class="zine-topic-grid">
+                        <span>Identity essays</span><span>Cuisine across South Asia</span><span>Spill the Chai</span>
+                        <span>Eating with hands</span><span>Jewelry &amp; fashion</span><span>Westernization</span>
+                        <span>Architecture precedents</span><span>Unspoken rules</span><span>Ramadan reflections</span>
+                        <span>Urdu dialogue</span><span>Bhaiya / sibling bonds</span><span>Nani&rsquo;s lessons</span>
+                    </div>
+                    <div class="project-meta" style="border-top:1px solid var(--line);color:var(--ink);"><span>Magazine / Zine</span><span>SACA Utsav</span><span>28 Pages</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fine Art -->
+    <section class="section light-section" id="fine-art" style="border-top:1px solid var(--line);">
         <div class="container">
             <p class="section-label">Fine Art</p>
-            <h2 class="section-title">Charcoal Portraits</h2>
-            <p class="section-intro">
-                Trained at Ichen Art Academy, I've created over 35 oil paintings, charcoal drawings, and digital art pieces. 
-                These charcoal portraits hold deep personal meaning &mdash; each capturing not just a likeness, 
-                but the warmth and spirit of the people I love.
-            </p>
-        </div>
-
-        <div class="art-gallery">
-            <div class="art-piece">
-                <img src="images/p2_nani_charcoal.jpg" alt="Nani - Charcoal Portrait" loading="lazy">
-                <div class="art-overlay">
-                    <h3>Nani</h3>
-                    <p>A portrait of the light of my life, my grandmother. Her wrinkles represent her everlasting smile and her eyes shine with pride. She is what I see when I hear the word love.</p>
-                    <span>Charcoal &bull; 12" x 14" &bull; 2023</span>
-                </div>
-            </div>
-            <div class="art-piece">
-                <img src="images/p2_bliss_charcoal.jpg" alt="Bliss - Charcoal Portrait" loading="lazy">
-                <div class="art-overlay">
-                    <h3>Bliss</h3>
-                    <p>She represents the feeling of wind running through your hair &mdash; absolute calm and contentment. Light moves across her face while dark values define her characteristics.</p>
-                    <span>Charcoal &bull; 12" x 14" &bull; 2022</span>
-                </div>
-            </div>
-            <div class="art-piece">
-                <img src="images/p2_ms_khan_charcoal.jpg" alt="Ms. Khan - Charcoal Portrait" loading="lazy">
-                <div class="art-overlay">
-                    <h3>Ms. Khan</h3>
-                    <p>A memorial portrait for my friend whose mother passed away. I hoped to capture her mother's warmth and patience. This piece taught me that art can heal &mdash; and that everything I create should have meaning and purpose.</p>
-                    <span>Charcoal &bull; 12" x 14" &bull; 2024</span>
-                </div>
+            <h2 class="huge-heading">Charcoal Portraits</h2>
+            <p class="section-intro" style="opacity:0.72;margin:1rem 0 2rem;">Trained at Ichen Art Academy &mdash; over 35 oil paintings, charcoal drawings, and digital pieces.</p>
+            <div class="art-gallery">
+                <div class="art-piece" data-src="images/p2_nani_charcoal.jpg"><img src="images/p2_nani_charcoal.jpg" alt="Nani charcoal portrait" loading="lazy"><div class="art-overlay"><h3>Nani</h3><p>A portrait of the light of my life, my grandmother.</p><span>Charcoal &bull; 12&quot; x 14&quot; &bull; 2023</span></div></div>
+                <div class="art-piece" data-src="images/p2_bliss_charcoal.jpg"><img src="images/p2_bliss_charcoal.jpg" alt="Bliss charcoal portrait" loading="lazy"><div class="art-overlay"><h3>Bliss</h3><p>She represents the feeling of wind through your hair.</p><span>Charcoal &bull; 12&quot; x 14&quot; &bull; 2022</span></div></div>
+                <div class="art-piece" data-src="images/p2_ms_khan_charcoal.jpg"><img src="images/p2_ms_khan_charcoal.jpg" alt="Ms. Khan charcoal portrait" loading="lazy"><div class="art-overlay"><h3>Ms. Khan</h3><p>A memorial portrait for my friend whose mother passed away.</p><span>Charcoal &bull; 12&quot; x 14&quot; &bull; 2024</span></div></div>
             </div>
         </div>
     </section>
 
-    <!-- Skills & Experience Section -->
-    <section class="section skills-section" id="skills">
+    <!-- Skills -->
+    <section class="section light-section" id="skills" style="border-top:1px solid var(--line);">
         <div class="container">
-            <p class="section-label">Skills &amp; Experience</p>
-            <h2 class="section-title">Tools, Training &amp; Background</h2>
-
-            <div class="skills-grid">
+            <p class="section-label">Skills</p>
+            <h2 class="huge-heading">Skills</h2>
+            <div class="skills-grid" style="margin-top:2.5rem;">
                 <div class="skill-group">
                     <h3>Design Software</h3>
                     <ul class="skill-list">
@@ -1003,7 +552,6 @@
                         <li><span class="skill-name">Procreate / Canva</span><span class="skill-level proficient"></span></li>
                     </ul>
                 </div>
-
                 <div class="skill-group">
                     <h3>Hand Techniques</h3>
                     <ul class="skill-list">
@@ -1015,7 +563,6 @@
                         <li><span class="skill-name">Paper Collage</span><span class="skill-level proficient"></span></li>
                     </ul>
                 </div>
-
                 <div class="skill-group">
                     <h3>Architecture Skills</h3>
                     <ul class="skill-list">
@@ -1027,7 +574,6 @@
                         <li><span class="skill-name">Digital Collage</span><span class="skill-level proficient"></span></li>
                     </ul>
                 </div>
-
                 <div class="skill-group">
                     <h3>Other</h3>
                     <ul class="skill-list">
@@ -1044,88 +590,41 @@
             <div class="experience-timeline">
                 <h3 class="timeline-title">Education &amp; Experience</h3>
                 <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-date">2025 &ndash; Present</div>
-                        <div class="timeline-content">
-                            <h4>University of Oregon &mdash; B.Arch</h4>
-                            <p>5-year professional architecture program. <a href="https://provost.uoregon.edu/deans-list" target="_blank" rel="noopener" class="deans-list-link">Dean's List</a>, 4.1 GPA. Executive Chair, Public Relations &mdash; <a href="https://uoregon.campuslabs.com/engage/organization/students-of-the-indian-subcontinent" target="_blank" rel="noopener" class="deans-list-link">South Asian Cultural Alliance (SACA)</a>. Created <em>Bottu Mag</em> for SACA's Utsav programme. AIA Student Chapter.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">Summer 2024</div>
-                        <div class="timeline-content">
-                            <h4>Cal Poly SLO &mdash; Architecture Summer Workshop</h4>
-                            <p>4-week intensive in design fundamentals, structural engineering, site/community planning. Final gallery exhibition.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">2023 &ndash; Present</div>
-                        <div class="timeline-content">
-                            <h4>Brushmi's Designs &mdash; Founder</h4>
-                            <p>Graphic design business specializing in logos and merchandise. Clients include school teams, student coalitions, and a medical podcast.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">2021 &ndash; 2024</div>
-                        <div class="timeline-content">
-                            <h4>Ichen Art Academy</h4>
-                            <p>Mastered charcoal portraiture, oil painting, and digital art. Created 35+ pieces across multiple media. AP Studio Art Bootcamp.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-date">2019 &ndash; 2025</div>
-                        <div class="timeline-content">
-                            <h4>Boy Scouts of America &mdash; Distinguished Eagle Scout</h4>
-                            <p>Co-founded an all-female troop (60+ members). Assistant Senior Patrol Leader. Eagle Project: community mural at Fremont Christian School.</p>
-                        </div>
-                    </div>
+                    <div class="timeline-item"><div class="timeline-date">2025 &ndash; Present</div><div class="timeline-content"><h4>University of Oregon &mdash; B.Arch</h4><p>5-year professional architecture program. Dean&rsquo;s List, 4.1 GPA. Executive Chair, Public Relations &mdash; South Asian Cultural Alliance (SACA). Created Bottu Mag. AIA Student Chapter.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">Sep 2026 &ndash; Present</div><div class="timeline-content"><h4>Clark Honors College &mdash; Social Media Producer &amp; Coordinator</h4><p>Update the newsletter and social media posts, and keep the Clark Honors College brand current, consistent, and lively.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">Sep 2026 &ndash; Present</div><div class="timeline-content"><h4>Kohler Architects Inc. &mdash; Architecture Intern</h4><p>Handle social media and Houzz posts, help facilitate and create the firm website, and work directly with Matt Kohler on his needs and projects.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">Summer 2024</div><div class="timeline-content"><h4>Cal Poly SLO &mdash; Architecture Summer Workshop</h4><p>4-week intensive in design fundamentals, structural engineering, and site/community planning.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">2023 &ndash; Present</div><div class="timeline-content"><h4>Brushmi&rsquo;s Designs &mdash; Founder</h4><p>Graphic design business specializing in logos and merchandise.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">2021 &ndash; 2024</div><div class="timeline-content"><h4>Ichen Art Academy</h4><p>Mastered charcoal portraiture, oil painting, and digital art. 35+ pieces.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">2019 &ndash; 2025</div><div class="timeline-content"><h4>Boy Scouts of America &mdash; Distinguished Eagle Scout</h4><p>Co-founded an all-female troop (60+ members). Eagle Project: community mural.</p></div></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Resume Section -->
-    <section class="section resume-section contrast-section" id="resume">
+    <!-- Resume & Contact -->
+    <section class="section light-section" id="resume" style="border-top:1px solid var(--line);">
         <div class="container">
             <p class="section-label">Resume</p>
-            <h2 class="section-title">Download My Resume</h2>
-            <p class="section-intro">
-                One-page overview of my education, skills, design experience, and leadership.
-            </p>
+            <h2 class="huge-heading">Resume &amp; Contact</h2>
+            <p class="section-intro" style="opacity:0.72;margin:1rem 0 1.6rem;">One-page overview of my education, skills, design experience, and leadership.</p>
             <div class="resume-actions">
-                <a href="resume_rashmi_bhatia.pdf" download class="btn btn-primary resume-download-btn">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px; margin-right: 6px;">
-                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
-                    </svg>
-                    Download PDF
-                </a>
+                <a href="resume_rashmi_bhatia.pdf" download class="btn btn-solid">Download PDF</a>
                 <a href="resume_rashmi_bhatia.pdf" target="_blank" class="btn btn-outline">Open in New Tab</a>
             </div>
-            <div class="resume-embed">
-                <iframe src="resume_rashmi_bhatia.pdf" title="Rashmi Bhatia Resume"></iframe>
-            </div>
+            <div class="resume-embed"><iframe src="resume_rashmi_bhatia.pdf" title="Rashmi Bhatia Resume"></iframe></div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
+    <section class="section light-section" id="contact" style="border-top:1px solid var(--line); text-align:center;">
         <div class="container">
             <p class="section-label">Contact</p>
-            <h2 class="section-title">Let's Connect</h2>
+            <h2 class="huge-heading">Let&rsquo;s Connect</h2>
             <p class="contact-body">Interested in collaboration, opportunities, or just want to chat about architecture and design?</p>
             <div class="contact-links">
-                <a href="mailto:bhatiarashmi857@gmail.com" class="contact-link">
-                    <span class="contact-icon">&#9993;</span>
-                    <span>bhatiarashmi857@gmail.com</span>
-                </a>
-                <a href="https://www.linkedin.com/in/bhatiarashmi" target="_blank" rel="noopener" class="contact-link">
-                    <span class="contact-icon">&#9679;</span>
-                    <span>LinkedIn &mdash; /in/bhatiarashmi</span>
-                </a>
-                <a href="https://www.instagram.com/brushmiii/" target="_blank" rel="noopener" class="contact-link">
-                    <span class="contact-icon">&#9733;</span>
-                    <span>@brushmiii</span>
-                </a>
+                <a href="mailto:bhatiarashmi857@gmail.com" class="contact-link"><span>&#9993;</span><span>bhatiarashmi857@gmail.com</span></a>
+                <a href="https://www.linkedin.com/in/bhatiarashmi" target="_blank" rel="noopener" class="contact-link"><span>&#9679;</span><span>LinkedIn &mdash; /in/bhatiarashmi</span></a>
+                <a href="https://www.instagram.com/sketchbook.rashmi/" target="_blank" rel="noopener" class="contact-link"><span>&#9733;</span><span>@sketchbook.rashmi</span></a>
             </div>
         </div>
     </section>
@@ -1134,17 +633,21 @@
     <footer class="footer">
         <div class="container">
             <p>&copy; 2026 Rashmi Bhatia &bull; University of Oregon B.Arch</p>
-            <p class="copyright-notice">All images, drawings, models, written content, and design work displayed on this site are the intellectual property of Rashmi Bhatia. Unauthorized reproduction, distribution, or use of any materials is strictly prohibited without prior written consent.</p>
+            <p class="copyright-notice">All images, drawings, models, written content, and design work displayed on this site are the intellectual property of Rashmi Bhatia. Unauthorized reproduction, distribution, or use is strictly prohibited without prior written consent.</p>
         </div>
     </footer>
 
-    <!-- Lightbox Modal -->
-    <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" id="lightboxClose">&times;</button>
-        <img src="" alt="" id="lightboxImg">
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image viewer">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8592;</button>
+        <figure class="lightbox-stage">
+            <img src="" alt="" id="lightboxImg">
+            <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+        </figure>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8594;</button>
     </div>
 
-    <!-- Scroll-to-top -->
     <button id="toTop" class="to-top" aria-label="Back to top" hidden>&uarr;</button>
 
     <script src="script.js"></script>
