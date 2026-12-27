@@ -26,7 +26,18 @@
 
     <!-- Header -->
     <header class="site-header" id="siteHeader">
-        <a href="#top" class="brand" aria-label="Rashmi Bhatia — home"><img src="images/rashmi-bhatia-logo.png" alt="Rashmi Bhatia"></a>
+        <a href="record-intro.html" class="brand brand-vinyl" aria-label="Play the record intro" title="Play the record intro">
+            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+                <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                <circle cx="32" cy="32" r="25" fill="none" stroke="currentColor" stroke-width="0.7"/>
+                <circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="0.7"/>
+                <circle cx="32" cy="32" r="18" fill="none" stroke="currentColor" stroke-width="0.7"/>
+                <circle cx="32" cy="32" r="14" fill="none" stroke="currentColor" stroke-width="0.7"/>
+                <circle cx="32" cy="32" r="10" fill="none" stroke="currentColor" stroke-width="1"/>
+                <circle cx="32" cy="32" r="3" fill="none" stroke="currentColor" stroke-width="1"/>
+                <circle cx="32" cy="32" r="1.2" fill="currentColor"/>
+            </svg>
+        </a>
         <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
             <span></span><span></span><span></span>
         </button>
@@ -34,7 +45,6 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
                 <li><a href="#studios-index">Design Studios</a></li>
-                <li><a href="#personal">Personal Projects</a></li>
                 <li><a href="#world-sketchbook">World Sketchbook</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#resume">Resume &amp; Contact</a></li>
@@ -64,12 +74,9 @@
         <div class="container about-copy">
             <p class="section-label">About</p>
             <p class="about-body">
-                Hi, I&rsquo;m Rashmi! Raised in Fremont, California and currently in my second year studying
-                architecture at the University of Oregon, I&rsquo;m fascinated by how we translate ideas from
-                loose, hand-drawn lines into complex digital worlds. Lately, I&rsquo;ve been channeling that
-                curiosity into researching new digital mediums and tools for spatial design. When I&rsquo;m not
-                in studio or experimenting on screen, I&rsquo;m traveling, exploring local coffee shops, and
-                filling sketchbooks with the places I visit.
+                There&rsquo;s something about a record playing that makes a room feel like home. The warmth, the crackle, the way you settle in without meaning to. It&rsquo;s the same reason I love art and architecture.
+                <br><br>
+                I&rsquo;m Rashmi Bhatia, a second-year B.Arch student at the University of Oregon. For me, architecture is one of many ways to create that feeling. I&rsquo;m just as drawn to graphic design and new technology, and I like that I can follow whatever sparks my curiosity. Whatever I end up putting into the world, I hope it makes people feel the way I do when I listen to a record.
             </p>
         </div>
     </section>
@@ -77,54 +84,30 @@
     <!-- DESIGN STUDIOS index -->
     <section class="section studios-index" id="studios-index">
         <div class="container">
-            <h2 class="huge-heading">Design Studios:</h2>
-            <div class="index-head" style="margin-top: 2rem;"></div>
+            <h2 class="huge-heading">Design Studios</h2>
+            <p class="album-prompt">Pick Your Album</p>
             <div class="studio-index-grid">
-                <a href="#arch383" class="studio-index-card">
-                    <img class="studio-index-image" src="images/arch383/arch383-04-massing.webp" alt="ARCH 383 market hall massing study" loading="lazy">
-                    <span class="studio-index-num">01</span>
-                    <span class="studio-index-course">ARCH 383</span>
-                    <span class="studio-index-title">Market Hall</span>
-                    <span class="studio-index-meta">Fall &middot; 2nd Year</span>
+                <a href="#arch383" class="studio-index-card" aria-label="ARCH 383: Market Hall">
+                    <img class="studio-index-image" src="images/album-covers/arch383-market-hall.png" alt="ARCH 383 Market Hall album cover" loading="lazy">
                 </a>
-                <a href="#arch284-studio" class="studio-index-card">
-                    <img class="studio-index-image" src="images/arch284_photo_b.jpg" alt="ARCH 284 design studio review" loading="lazy">
-                    <span class="studio-index-num">02</span>
-                    <span class="studio-index-course">ARCH 284</span>
-                    <span class="studio-index-title">Foothills Field Institute</span>
-                    <span class="studio-index-meta">Spring &middot; 1st Year</span>
+                <a href="#arch284-studio" class="studio-index-card" aria-label="ARCH 284: Foothills Field Institute">
+                    <img class="studio-index-image" src="images/album-covers/arch284-foothills-field-institute.png" alt="ARCH 284 Foothills Field Institute album cover" loading="lazy">
                 </a>
-                <a href="#design-studio" class="studio-index-card">
-                    <img class="studio-index-image" src="images/arch283_final_gate_path.jpg" alt="ARCH 283 final spatial sequence model" loading="lazy">
-                    <span class="studio-index-num">03</span>
-                    <span class="studio-index-course">ARCH 283</span>
-                    <span class="studio-index-title">Spatial Thinking</span>
-                    <span class="studio-index-meta">Winter &middot; 1st Year</span>
+                <a href="#design-studio" class="studio-index-card" aria-label="ARCH 283: Spatial Thinking">
+                    <img class="studio-index-image" src="images/album-covers/arch283-spatial-thinking.png" alt="ARCH 283 Spatial Thinking album cover" loading="lazy">
                 </a>
             </div>
 
             <h3 class="notable-label">Notable Courses</h3>
             <div class="studio-index-grid">
-                <a href="#arch222" class="studio-index-card">
-                    <img class="studio-index-image" src="images/arch222_m3_frames.png" alt="ARCH 222 digital frame study" loading="lazy">
-                    <span class="studio-index-num">04</span>
-                    <span class="studio-index-course">ARCH 222</span>
-                    <span class="studio-index-title">Computer Graphics</span>
-                    <span class="studio-index-meta">Winter &middot; 1st Year</span>
+                <a href="#arch222" class="studio-index-card" aria-label="ARCH 222: Computer Graphics">
+                    <img class="studio-index-image" src="images/album-covers/arch222-computer-graphics.png" alt="ARCH 222 Computer Graphics album cover" loading="lazy">
                 </a>
-                <a href="#spatial-composition" class="studio-index-card">
-                    <img class="studio-index-image" src="images/spatial/spatial-01-hero-oblique.jpg" alt="Spatial composition model study" loading="lazy">
-                    <span class="studio-index-num">04</span>
-                    <span class="studio-index-course">ARCH 450</span>
-                    <span class="studio-index-title">Spatial Composition</span>
-                    <span class="studio-index-meta">Fall &middot; 2nd Year</span>
+                <a href="#spatial-composition" class="studio-index-card" aria-label="ARCH 450: Spatial Composition">
+                    <img class="studio-index-image" src="images/album-covers/arch450-spatial-composition.png" alt="ARCH 450 Spatial Composition album cover" loading="lazy">
                 </a>
-                <a href="#building-construction" class="studio-index-card">
-                    <img class="studio-index-image" src="images/construction/construction-structural-axon.png" alt="Building construction structural axonometric" loading="lazy">
-                    <span class="studio-index-num">04</span>
-                    <span class="studio-index-course">ARCH 470</span>
-                    <span class="studio-index-title">Building Construction</span>
-                    <span class="studio-index-meta">Fall &middot; 2nd Year</span>
+                <a href="#building-construction" class="studio-index-card" aria-label="ARCH 470: Building Construction">
+                    <img class="studio-index-image" src="images/album-covers/arch470-building-construction.png" alt="ARCH 470 Building Construction album cover" loading="lazy">
                 </a>
             </div>
         </div>
@@ -155,7 +138,7 @@
         </div>
         <div class="container">
             <div class="course-body">
-                <div class="projects-grid">
+                <div class="projects-grid" data-project-slideshow role="group" aria-label="ARCH 383 project slideshow">
                     <article class="project-card wide" data-src="images/arch383/arch383-05-me-poster.jpg" data-cap="Rashmi Bhatia with her final ARCH 383 poster">
                         <div class="project-images"><img src="images/arch383/arch383-05-me-poster.jpg" alt="Rashmi Bhatia presenting the ARCH 383 market hall poster" loading="lazy"></div>
                         <div class="project-info"><span class="project-tag">Final Pinup</span><h3>Me &amp; My Poster</h3><div class="project-meta"><span>ARCH 383</span><span>Final Review</span></div></div>
@@ -201,10 +184,12 @@
         </div>
         <div class="container">
             <div class="course-body">
-                <div class="projects-grid">
+                <div class="projects-grid" data-project-slideshow role="group" aria-label="ARCH 284 project slideshow">
                     <article class="project-card" data-src="images/arch284_photo_a.jpg" data-cap="Foothills Field Institute — Midterm pinup, photo 01"><div class="project-images"><img src="images/arch284_photo_a.jpg" alt="Foothills Field Institute midterm pinup photo 01" loading="lazy"></div><div class="project-info"><span class="project-tag">Midterm Pinup</span><h3>Photo 01</h3><div class="project-meta"><span>Mixed Media</span><span>Midterm</span></div></div></article>
                     <article class="project-card" data-src="images/arch284_photo_b.jpg" data-cap="Foothills Field Institute — Midterm pinup, photo 02"><div class="project-images"><img src="images/arch284_photo_b.jpg" alt="Foothills Field Institute midterm pinup photo 02" loading="lazy"></div><div class="project-info"><span class="project-tag">Midterm Pinup</span><h3>Photo 02</h3><div class="project-meta"><span>Mixed Media</span><span>Midterm</span></div></div></article>
                     <article class="project-card" data-src="images/arch284_photo_c.jpg" data-cap="Foothills Field Institute — Final pinup, photo 03"><div class="project-images"><img src="images/arch284_photo_c.jpg" alt="Foothills Field Institute final pinup photo 03" loading="lazy"></div><div class="project-info"><span class="project-tag">Final Pinup</span><h3>Photo 03</h3><div class="project-meta"><span>Mixed Media</span><span>Final</span></div></div></article>
+                </div>
+                <div class="projects-grid">
                     <article class="project-card wide doc-card">
                         <div class="project-info">
                             <span class="project-tag">Midterm Summary</span>
@@ -237,7 +222,7 @@
         </div>
         <div class="container">
             <div class="course-body">
-                <div class="projects-grid">
+                <div class="projects-grid" data-project-slideshow role="group" aria-label="ARCH 283 project slideshow">
                     <article class="project-card" data-src="images/arch283_hand_drawing.jpg" data-cap="Hand drawing studies"><div class="project-images"><img src="images/arch283_hand_drawing.jpg" alt="Hand drawing studies" loading="lazy"></div><div class="project-info"><span class="project-tag">Observational Drawing</span><h3>Hand Drawing Studies</h3><div class="project-meta"><span>Graphite</span><span>8.5&quot; x 11&quot;</span></div></div></article>
                     <article class="project-card" data-src="images/arch283_01_seven_points.jpg" data-cap="Seven Points in Collaboration"><div class="project-images"><img src="images/arch283_01_seven_points.jpg" alt="Seven points in collaboration" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 01</span><h3>Seven Points in Collaboration</h3><div class="project-meta"><span>Micron Pen</span><span>11&quot; x 17&quot;</span></div></div></article>
                     <article class="project-card" data-src="images/arch283_02_line_composition.jpg" data-cap="Line composition"><div class="project-images"><img src="images/arch283_02_line_composition.jpg" alt="Line composition" loading="lazy"></div><div class="project-info"><span class="project-tag">Assignment 02</span><h3>Line Composition</h3><div class="project-meta"><span>Chipboard &amp; Cardstock</span><span>7&quot; x 7&quot;</span></div></div></article>
@@ -358,7 +343,7 @@
         </div>
         <div class="container">
             <div class="course-body">
-                <div class="projects-grid">
+                <div class="projects-grid" data-project-slideshow role="group" aria-label="ARCH 470 Building Construction slideshow">
                     <article class="project-card" data-src="images/construction/construction-first-floor-plan.png" data-cap="First floor plan"><div class="project-images"><img src="images/construction/construction-first-floor-plan.png" alt="First floor plan" loading="lazy"></div><div class="project-info"><span class="project-tag">Floor Plan</span><h3>First Floor Plan</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
                     <article class="project-card" data-src="images/construction/construction-second-floor-plan.png" data-cap="Second floor plan"><div class="project-images"><img src="images/construction/construction-second-floor-plan.png" alt="Second floor plan" loading="lazy"></div><div class="project-info"><span class="project-tag">Floor Plan</span><h3>Second Floor Plan</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
                     <article class="project-card" data-src="images/construction/construction-roof-wall.png" data-cap="Roof-wall detail"><div class="project-images"><img src="images/construction/construction-roof-wall.png" alt="Roof wall detail" loading="lazy"></div><div class="project-info"><span class="project-tag">Detail</span><h3>Roof&ndash;Wall Detail</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
@@ -367,6 +352,8 @@
                     <article class="project-card" data-src="images/construction/construction-structural-axon.png" data-cap="Structural axon"><div class="project-images"><img src="images/construction/construction-structural-axon.png" alt="Structural axon" loading="lazy"></div><div class="project-info"><span class="project-tag">Axonometric</span><h3>Structural Axon</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
                     <article class="project-card" data-src="images/construction/construction-peelaway-annotated.png" data-cap="Peelaway bay annotated"><div class="project-images"><img src="images/construction/construction-peelaway-annotated.png" alt="Peelaway bay annotated" loading="lazy"></div><div class="project-info"><span class="project-tag">3D Study</span><h3>Peelaway Bay &mdash; Annotated</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
                     <article class="project-card" data-src="images/construction/construction-peelaway-3d.png" data-cap="Peelaway bay 3D"><div class="project-images"><img src="images/construction/construction-peelaway-3d.png" alt="Peelaway bay 3D" loading="lazy"></div><div class="project-info"><span class="project-tag">3D Study</span><h3>Peelaway Bay &mdash; 3D</h3><div class="project-meta"><span>Building Construction</span></div></div></article>
+                </div>
+                <div class="projects-grid">
                     <article class="project-card wide doc-card">
                         <div class="project-info">
                             <span class="project-tag">Final Report</span>
@@ -427,7 +414,7 @@
         </div>
         <div class="container">
             <div class="course-body">
-                <div class="projects-grid">
+                <div class="projects-grid" data-project-slideshow role="group" aria-label="From Concept to Model project slideshow">
                     <article class="project-card" data-src="images/p2_framed_composition.jpg" data-cap="Framed composition"><div class="project-images"><img src="images/p2_framed_composition.jpg" alt="Framed composition" loading="lazy"></div><div class="project-info"><span class="project-tag">Photography</span><h3>Framed Composition</h3><div class="project-meta"><span>Photography</span><span>2024</span></div></div></article>
                     <article class="project-card" data-src="images/p2_diagramming.jpg" data-cap="Diagramming"><div class="project-images"><img src="images/p2_diagramming.jpg" alt="Diagramming" loading="lazy"></div><div class="project-info"><span class="project-tag">Analytical</span><h3>Diagramming</h3><div class="project-meta"><span>Transparent Paper &amp; Markers</span><span>14&quot; x 17&quot;</span></div></div></article>
                     <article class="project-card" data-src="images/p2_surface_plane.jpg" data-cap="Surface-plane"><div class="project-images"><img src="images/p2_surface_plane.jpg" alt="Surface plane" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Building</span><h3>Surface-Plane</h3><div class="project-meta"><span>Bristol &amp; Sticks</span><span>7&quot; x 3&quot;</span></div></div></article>
@@ -437,48 +424,6 @@
                     <article class="project-card wide" data-src="images/p2_redefining_city.jpg" data-cap="[RE]Defining City — Cataracta"><div class="project-images"><img src="images/p2_redefining_city.jpg" alt="Redefining city Cataracta" loading="lazy"></div><div class="project-info"><span class="project-tag">Collaboration &bull; Urban Design</span><h3>[RE] Defining City &mdash; Cataracta</h3><div class="project-meta"><span>Bristol, Wood &amp; Cardboard</span><span>Map + Model + Diorama</span></div></div></article>
                     <article class="project-card" data-src="images/p2_live_work_share.jpg" data-cap="Live-work-share"><div class="project-images"><img src="images/p2_live_work_share.jpg" alt="Live work share" loading="lazy"></div><div class="project-info"><span class="project-tag">Model Building</span><h3>Live &mdash; Work &mdash; Share</h3><div class="project-meta"><span>Basswood, Bristol &amp; Sticks</span><span>4&quot; x 7&quot;</span></div></div></article>
                     <article class="project-card" data-src="images/p2_sketchbook.jpg" data-cap="Little Black Sketchbook"><div class="project-images"><img src="images/p2_sketchbook.jpg" alt="Little black sketchbook" loading="lazy"></div><div class="project-info"><span class="project-tag">Personal</span><h3>Little Black Sketchbook</h3><div class="project-meta"><span>Pen &amp; Paper</span><span>6&quot; x 4&quot; &mdash; Ongoing</span></div></div></article>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PERSONAL PROJECTS -->
-    <section class="section light-section" id="personal">
-        <div class="container">
-            <div class="light-head">
-                <p class="section-label">Personal Projects</p>
-                <h2 class="huge-heading">Personal Projects</h2>
-            </div>
-            <div class="zine-showcase">
-                <div class="zine-cover-card">
-                    <a class="zine-cover-art-link" href="images/bottu-magazine.pdf" target="_blank" rel="noopener" aria-label="Open Bottu magazine PDF">
-                        <img class="zine-cover-art" src="images/bottu_mag_cover.jpg" alt="Download Bottu Mag — the South Asian zine" loading="lazy">
-                    </a>
-                    <div class="zine-cover-text">
-                        <p class="zine-cover-label">The South Asian Zine</p>
-                        <h3><a href="images/bottu-magazine.pdf" target="_blank" rel="noopener">Bottu</a></h3>
-                        <p>The bottu is more than a mark; it is a gateway &mdash; reclaiming a symbol of memory, identity, and cultural pride.</p>
-                        <div class="zine-actions">
-                            <a href="images/bottu-magazine.pdf" target="_blank" rel="noopener" class="btn btn-solid on-dark">View Magazine</a>
-                            <a href="images/bottu-magazine.pdf" download="Bottu-Magazine.pdf" class="btn on-dark">Download PDF</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="zine-content-card">
-                    <span class="project-tag" style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;">Editorial Strategy &bull; Illustration &bull; Visual Identity</span>
-                    <h3>A publication that turns heritage into an accessible design experience</h3>
-                    <p>The magazine translates cultural memory into a student-facing resource: part art book, part guide, part invitation. Personal essays sit beside illustrated explainers, food spreads, and architectural research.</p>
-                    <div class="zine-skills">
-                        <div><strong>Employer-facing skills</strong><span>Publication layout, visual systems, copywriting, cultural research, illustration, and art direction.</span></div>
-                        <div><strong>Community purpose</strong><span>Distributed as an Utsav resource to help participants learn, share, and celebrate South Asian culture.</span></div>
-                    </div>
-                    <div class="zine-topic-grid">
-                        <span>Identity essays</span><span>Cuisine across South Asia</span><span>Spill the Chai</span>
-                        <span>Eating with hands</span><span>Jewelry &amp; fashion</span><span>Westernization</span>
-                        <span>Architecture precedents</span><span>Unspoken rules</span><span>Ramadan reflections</span>
-                        <span>Urdu dialogue</span><span>Bhaiya / sibling bonds</span><span>Nani&rsquo;s lessons</span>
-                    </div>
-                    <div class="project-meta" style="border-top:1px solid var(--line);color:var(--ink);"><span>Magazine / Zine</span><span>SACA Utsav</span><span>28 Pages</span></div>
                 </div>
             </div>
         </div>

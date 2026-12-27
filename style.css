@@ -144,6 +144,11 @@ section[id] { min-height: 100svh; scroll-snap-align: start; scroll-snap-stop: no
     width: clamp(165px, 20vw, 260px);
 }
 .brand img { width: 100%; height: auto; }
+.brand.brand-vinyl { width: clamp(44px, 5vw, 58px); height: clamp(44px, 5vw, 58px); }
+.brand-vinyl svg { display: block; width: 100%; height: 100%; transform-origin: 50% 50%; animation: vinyl-spin 6s linear infinite; }
+.brand-vinyl:hover svg { animation-duration: 2s; }
+.brand-vinyl:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+@keyframes vinyl-spin { to { transform: rotate(360deg); } }
 .site-nav { display: flex; align-items: center; gap: 1.6rem; }
 .nav-links { display: flex; align-items: center; gap: 1.4rem; }
 .nav-links a {
@@ -243,35 +248,21 @@ section[id] { min-height: 100svh; scroll-snap-align: start; scroll-snap-stop: no
 
 /* --- Design studios index ------------------------------------------------- */
 .studios-index { background: var(--paper); border-top: 1px solid var(--line); }
-.index-head { margin-bottom: 2.2rem; }
 .studio-index-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1.2rem;
 }
 .studio-index-card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    padding: 1.6rem 1.4rem;
+    display: block;
+    padding: 0;
     border: 1px solid var(--ink);
-    background: var(--paper);
+    background: #fff;
     color: var(--ink);
-    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    transition: opacity 0.25s ease, transform 0.25s ease;
 }
-.studio-index-card:hover { background: var(--ink); color: var(--paper); transform: translateY(-3px); }
-.studio-index-card:hover .studio-index-num,
-.studio-index-card:hover .studio-index-meta { color: var(--on-black-muted); }
-.studio-index-num {
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: 2rem;
-    line-height: 1;
-    color: var(--ink);
-}
-.studio-index-course { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
-.studio-index-title { font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; line-height: 1.1; text-transform: uppercase; }
-.studio-index-meta { font-size: 0.72rem; opacity: 0.66; margin-top: auto; }
+.studio-index-card:hover { opacity: 0.88; transform: translateY(-3px); }
+.studio-index-image { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
 .notable-label { margin: 2.6rem 0 1.2rem; font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: 1.3rem; }
 
 /* --- Course section (black cards) ---------------------------------------- */
@@ -334,9 +325,23 @@ section[id] { min-height: 100svh; scroll-snap-align: start; scroll-snap-stop: no
 .project-card:hover { transform: translateY(-4px); border-color: var(--on-black); }
 .project-card.wide { grid-column: span 2; }
 .project-card.is-doc { cursor: default; }
-.project-images { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: #f5f5f5; }
+.project-images { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: #fff; }
 .project-images img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s cubic-bezier(0.2, 0.6, 0.2, 1); }
 .project-card:hover .project-images img { transform: scale(1.04); }
+.projects-grid[data-project-slideshow] { display: block; width: 100%; margin: 0 auto 1.5rem; }
+.projects-grid[data-project-slideshow] > .project-card { display: none; border: 0; background: transparent; transform: none; }
+.projects-grid[data-project-slideshow] > .project-card.is-current { display: block; animation: slideshow-enter 0.28s ease both; }
+.projects-grid[data-project-slideshow] > .project-card.is-current:hover { transform: none; border-color: transparent; }
+.projects-grid[data-project-slideshow] > .project-card[hidden] { display: none !important; }
+.projects-grid[data-project-slideshow] .project-images { width: 100%; height: clamp(280px, 58svh, 680px); aspect-ratio: auto; background: #fff; touch-action: pan-y; }
+.projects-grid[data-project-slideshow] .project-images img,
+.projects-grid[data-project-slideshow] > .project-card:hover .project-images img { object-fit: contain; transform: none; }
+.projects-grid[data-project-slideshow] .project-info { width: min(100%, 980px); margin: 0 auto; padding: 1rem 0 1.4rem; }
+.slideshow-controls { display: grid; grid-template-columns: 42px 1fr 42px; align-items: center; gap: 1rem; width: min(100%, 980px); margin: 0 auto 2.5rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.slideshow-controls button { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid var(--ink); background: transparent; color: var(--ink); font-size: 1.15rem; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease; }
+.slideshow-controls button:hover, .slideshow-controls button:focus-visible { background: var(--ink); color: var(--paper); }
+.slideshow-count { text-align: center; font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.62; }
+@keyframes slideshow-enter { from { opacity: 0.45; } to { opacity: 1; } }
 .project-info { padding: 1.3rem 1.4rem 1.4rem; }
 .project-tag { display: inline-block; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-black-muted); margin-bottom: 0.5rem; }
 .project-info h3 { font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; line-height: 1.12; text-transform: uppercase; color: var(--on-black); margin-bottom: 0.5rem; }
@@ -488,6 +493,7 @@ section[id] { min-height: 100svh; scroll-snap-align: start; scroll-snap-stop: no
     .lightbox { gap: 0.55rem; padding: 1rem; }
     .lightbox-stage { max-width: calc(100vw - 100px); }
     .lightbox-nav { width: 34px; height: 34px; }
+    .projects-grid[data-project-slideshow] .project-images { height: clamp(260px, 52svh, 520px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -496,6 +502,8 @@ section[id] { min-height: 100svh; scroll-snap-align: start; scroll-snap-stop: no
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .reveal { opacity: 1; transform: none; }
     .title-artwork-item { opacity: 1; transform: none; }
+    .brand-vinyl svg { animation: none; }
+    .projects-grid[data-project-slideshow] > .project-card.is-current { animation: none; }
 }
 
 /* --- Canva reference refinement: quieter editorial typography ------------ */
@@ -537,6 +545,7 @@ section[id] { min-height: 100svh; scroll-snap-align: start; scroll-snap-stop: no
     line-height: 1.15;
     letter-spacing: 0;
 }
+.album-prompt { margin: 0.65rem 0 2rem; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.66; }
 .notable-label {
     font-family: var(--font-body);
     font-weight: 400;
@@ -544,22 +553,7 @@ section[id] { min-height: 100svh; scroll-snap-align: start; scroll-snap-stop: no
     letter-spacing: 0;
 }
 
-.studio-index-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
-.studio-index-card {
-    padding: 0;
-    gap: 0.42rem;
-    border: 0;
-    background: transparent;
-    transition: opacity 0.25s ease;
-}
-.studio-index-card:hover { background: transparent; color: var(--ink); transform: translateY(-2px); opacity: 0.82; }
-.studio-index-card:hover .studio-index-num,
-.studio-index-card:hover .studio-index-meta { color: inherit; }
-.studio-index-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 0.45rem; }
-.studio-index-num { font-family: var(--font-body); font-size: 0.78rem; font-weight: 400; line-height: 1.2; }
-.studio-index-course { font-size: 0.62rem; font-weight: 400; letter-spacing: 0.04em; }
-.studio-index-title { font-family: var(--font-body); font-size: 0.86rem; font-weight: 400; line-height: 1.25; text-transform: none; }
-.studio-index-meta { font-size: 0.66rem; font-weight: 400; opacity: 0.68; }
+.studio-index-grid { gap: 1.5rem; }
 
 .course-section { border-top: 1px solid var(--line); }
 .course-head { padding: clamp(2.2rem, 4vw, 3.2rem) 0 1.4rem; }
@@ -598,7 +592,7 @@ section[id] { min-height: 100svh; scroll-snap-align: start; scroll-snap-stop: no
     .nav-links { gap: 1rem; }
 }
 @media (max-width: 560px) {
-    .studio-index-grid { grid-template-columns: 1fr; }
+    .studio-index-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
 }
 
 @media print {

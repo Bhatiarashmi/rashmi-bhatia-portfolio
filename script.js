@@ -124,6 +124,55 @@
         }
     });
 
+    /* --- Studio project slideshows -------------------------------------- */
+    document.querySelectorAll(".projects-grid[data-project-slideshow]").forEach((slideshow) => {
+        const slides = Array.from(slideshow.querySelectorAll(".project-card[data-src]"));
+        if (slides.length < 2) return;
+
+        slideshow.setAttribute("aria-roledescription", "carousel");
+        const controls = document.createElement("div");
+        controls.className = "slideshow-controls";
+        controls.innerHTML = `
+            <button type="button" class="slideshow-previous" aria-label="Previous slide">&#8592;</button>
+            <span class="slideshow-count" aria-live="polite"></span>
+            <button type="button" class="slideshow-next" aria-label="Next slide">&#8594;</button>
+        `;
+        slideshow.appendChild(controls);
+
+        const count = controls.querySelector(".slideshow-count");
+        let current = 0;
+
+        function showSlide(index) {
+            current = (index + slides.length) % slides.length;
+            slides.forEach((slide, i) => {
+                const active = i === current;
+                slide.hidden = !active;
+                slide.classList.toggle("is-current", active);
+                slide.setAttribute("aria-hidden", String(!active));
+                slide.setAttribute("aria-label", `Slide ${i + 1} of ${slides.length}: ${slide.dataset.cap || slide.querySelector("h3")?.textContent || "Project image"}`);
+            });
+            count.textContent = `${String(current + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
+        }
+
+        controls.querySelector(".slideshow-previous").addEventListener("click", () => showSlide(current - 1));
+        controls.querySelector(".slideshow-next").addEventListener("click", () => showSlide(current + 1));
+        slideshow.addEventListener("keydown", (event) => {
+            if (event.key === "ArrowLeft") { event.preventDefault(); showSlide(current - 1); }
+            if (event.key === "ArrowRight") { event.preventDefault(); showSlide(current + 1); }
+        });
+
+        let touchStartX = null;
+        slideshow.addEventListener("touchstart", (event) => { touchStartX = event.changedTouches[0].clientX; }, { passive: true });
+        slideshow.addEventListener("touchend", (event) => {
+            if (touchStartX === null) return;
+            const distance = event.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(distance) > 48) showSlide(current + (distance < 0 ? 1 : -1));
+            touchStartX = null;
+        }, { passive: true });
+
+        showSlide(0);
+    });
+
     /* --- Reveal on scroll ------------------------------------------------ */
     // Add .reveal to dynamic grid items
     const revealTargets = document.querySelectorAll(
