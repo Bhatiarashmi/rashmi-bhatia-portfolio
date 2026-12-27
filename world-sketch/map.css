@@ -1,0 +1,156 @@
+/* Scoped styles for the inline World Sketchbook map. */
+.world-sketch-app,
+.world-sketch-app * { box-sizing: border-box; }
+
+.world-sketch-app {
+    --map-bg: #fff;
+    --map-ink: #111;
+    --map-land: #f0f0f0;
+    --map-line: #999;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: clamp(480px, 72svh, 860px);
+    min-height: 480px;
+    overflow: hidden;
+    border: 1px solid var(--ink);
+    background: var(--map-bg);
+    color: var(--map-ink);
+    color-scheme: light;
+    font: 17px/1.5 'EB Garamond', Garamond, serif;
+}
+
+.world-sketch-app[data-theme="dark"] {
+    --map-bg: #000;
+    --map-ink: #fff;
+    --map-land: #151515;
+    --map-line: #666;
+    color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    .world-sketch-app:not([data-theme="light"]) {
+        --map-bg: #000;
+        --map-ink: #fff;
+        --map-land: #151515;
+        --map-line: #666;
+        color-scheme: dark;
+    }
+}
+
+.world-sketch-app .world-sketch-header {
+    position: relative;
+    flex: none;
+    padding: 1rem 1.4rem 0.8rem;
+    border-bottom: 1px solid var(--map-ink);
+}
+
+.world-sketch-app .world-sketch-header h2 {
+    margin: 0;
+    font: 400 clamp(1.45rem, 3vw, 2rem)/1.1 'EB Garamond', Garamond, serif;
+    text-transform: none;
+}
+
+.world-sketch-app .world-sketch-header p {
+    margin: 0.3rem 0 0;
+    font: 400 0.86rem/1.4 'EB Garamond', Garamond, serif;
+}
+
+.world-sketch-app button {
+    min-height: 34px;
+    padding: 0.2rem 0.8rem;
+    border: 1px solid var(--map-ink);
+    border-radius: 0;
+    background: var(--map-bg);
+    color: var(--map-ink);
+    font: 400 0.86rem/1.2 'EB Garamond', Garamond, serif;
+    cursor: pointer;
+}
+
+.world-sketch-app button:hover,
+.world-sketch-app button:focus-visible {
+    background: var(--map-ink);
+    color: var(--map-bg);
+}
+
+.world-sketch-app .world-sketch-mode {
+    position: absolute;
+    top: 0.8rem;
+    right: 1rem;
+    display: grid;
+    width: 38px;
+    min-height: 38px;
+    place-items: center;
+    padding: 0.35rem;
+    border: 0;
+}
+
+.world-sketch-app .world-sketch-mode svg { display: block; width: 24px; height: 24px; }
+.world-sketch-main { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.world-sketch-svg { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+.world-sketch-svg:active { cursor: grabbing; }
+.world-sketch-app path { fill: none; stroke: var(--map-ink); stroke-width: 0.6; vector-effect: non-scaling-stroke; }
+.world-sketch-app .world-sketch-pin { cursor: pointer; }
+.world-sketch-app .world-sketch-pin circle { fill: var(--map-ink); stroke: var(--map-bg); stroke-width: 2; }
+.world-sketch-app .world-sketch-pin .world-sketch-hit { fill: transparent; stroke: none; }
+.world-sketch-app .world-sketch-pin .world-sketch-ring { fill: none; stroke: var(--map-ink); stroke-width: 1; }
+.world-sketch-app .world-sketch-pin:focus-visible .world-sketch-ring { stroke-width: 3; }
+.world-sketch-app .world-sketch-pin text { fill: var(--map-ink); font-size: 15px; paint-order: stroke; stroke: var(--map-bg); stroke-width: 4px; }
+
+.world-sketch-app .world-sketch-panel {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    width: min(52%, 600px);
+    padding: 1rem;
+    border-left: 1px solid var(--map-ink);
+    background: var(--map-bg);
+    color: var(--map-ink);
+    transform: translateX(101%);
+    visibility: hidden;
+    transition: transform 0.5s, visibility 0.5s;
+}
+
+.world-sketch-app .world-sketch-panel.is-open { transform: none; visibility: visible; }
+.world-sketch-app .world-sketch-panel h4 { margin: 0; font: 500 1.35rem/1.2 'EB Garamond', Garamond, serif; }
+.world-sketch-app .world-sketch-panel > p { margin: 0; font-size: 0.86rem; }
+.world-sketch-app .world-sketch-place-nav { display: flex; align-items: center; gap: 0.65rem; }
+.world-sketch-app .world-sketch-place-nav span { flex: 1; text-align: center; font-size: 0.8rem; }
+.world-sketch-app .world-sketch-view { display: flex; flex: 0 0 20%; min-height: 54px; align-items: center; justify-content: center; border: 1px solid var(--map-ink); text-align: center; }
+.world-sketch-app .world-sketch-view a { padding: 0.7rem; color: var(--map-ink); font-size: 0.86rem; }
+.world-sketch-app .world-sketch-panel > img { flex: 1; width: 100%; min-height: 0; object-fit: contain; filter: grayscale(1); cursor: zoom-in; }
+
+.world-sketch-app .world-sketch-dialog {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 1rem;
+    border: 0;
+    background: var(--map-bg);
+    color: var(--map-ink);
+    cursor: zoom-out;
+}
+
+.world-sketch-app .world-sketch-dialog[open] { display: flex; flex-direction: column; gap: 0.5rem; }
+.world-sketch-app .world-sketch-dialog > button { align-self: flex-end; }
+.world-sketch-app .world-sketch-dialog > img { flex: 1; width: 100%; min-height: 0; object-fit: contain; filter: grayscale(1); }
+.world-sketch-app .world-sketch-dialog::backdrop { background: rgba(0, 0, 0, 0.82); }
+
+@media (max-width: 700px) {
+    .world-sketch-app { height: clamp(480px, 68svh, 720px); }
+    .world-sketch-app .world-sketch-panel { top: auto; left: 0; width: 100%; height: 80%; border-top: 1px solid var(--map-ink); border-left: 0; transform: translateY(101%); }
+    .world-sketch-app .world-sketch-panel.is-open { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .world-sketch-app .world-sketch-panel { transition: none; }
+}

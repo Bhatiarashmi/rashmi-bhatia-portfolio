@@ -43,7 +43,7 @@
     const chapters = Array.from(document.querySelectorAll("section[id]"));
     const chapterLabel = (section, index) => {
         if (section.id === "top") return "Cover";
-        const heading = section.querySelector(".course-title, .huge-heading, .section-label");
+        const heading = section.querySelector(".course-title, .huge-heading, .section-label, .world-sketch-title");
         return heading ? heading.textContent.replace(/\s+/g, " ").trim().replace(/:$/, "") : `Page ${index + 1}`;
     };
     const chapterRail = document.createElement("nav");
@@ -127,7 +127,7 @@
     /* --- Reveal on scroll ------------------------------------------------ */
     // Add .reveal to dynamic grid items
     const revealTargets = document.querySelectorAll(
-        ".project-card, .studio-index-card, .art-piece, .zine-cover-card, .zine-content-card, .timeline-item, .skill-group, .course-detail-item"
+        ".project-card, .studio-index-card, .art-piece, .zine-cover-card, .zine-content-card, .timeline-item, .course-detail-item"
     );
     revealTargets.forEach((el) => el.classList.add("reveal"));
 

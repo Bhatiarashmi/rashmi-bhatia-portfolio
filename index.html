@@ -16,7 +16,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="world-sketch/map.css">
 </head>
 <body>
 
@@ -33,7 +35,8 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#studios-index">Design Studios</a></li>
                 <li><a href="#personal">Personal Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
+                <li><a href="#world-sketchbook">World Sketchbook</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#resume">Resume &amp; Contact</a></li>
             </ul>
         </nav>
@@ -439,34 +442,6 @@
         </div>
     </section>
 
-    <!-- ARH 314 -->
-    <section class="course-section" id="research">
-        <div class="container">
-            <div class="course-head">
-                <div class="course-title-row">
-                    <div>
-                        <h2 class="course-title">ARH 314: Research &amp; Writing</h2>
-                        <span class="course-term">Rani Ki Vav &mdash; The Queen&rsquo;s Stepwell</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="course-body">
-                <div class="projects-grid">
-                    <article class="project-card wide doc-card">
-                        <div class="project-info">
-                            <span class="project-tag">Research Paper</span>
-                            <h3>Rani Ki Vav &mdash; The Queen&rsquo;s Stepwell</h3>
-                            <p>Built in 1063 CE by Queen Udayamati, Rani Ki Vav is an &ldquo;inverted temple&rdquo; descending seven levels into the earth. My paper argues the stepwell&rsquo;s commissioning by a widowed queen and its imagery of apsar&#257;s create a powerful statement about women&rsquo;s agency in medieval Indian architecture.</p>
-                            <div class="project-meta"><span>ARH 314 &bull; University of Oregon</span><span>Fall 2025</span><span>11 Pages</span></div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- PERSONAL PROJECTS -->
     <section class="section light-section" id="personal">
         <div class="container">
@@ -509,6 +484,39 @@
         </div>
     </section>
 
+    <!-- WORLD SKETCHBOOK -->
+    <section class="section light-section world-sketch-section" id="world-sketchbook" aria-labelledby="worldSketchTitle" style="border-top:1px solid var(--line);">
+        <div class="container">
+            <p class="world-sketch-status" id="worldSketchStatus" role="status" aria-live="polite" hidden></p>
+            <div class="world-sketch-app" id="worldSketchApp" role="group" aria-label="Interactive map of places sketched by Rashmi">
+                <header class="world-sketch-header">
+                    <button class="world-sketch-mode" id="worldSketchMode" type="button" aria-label="Switch map color theme"></button>
+                    <h2 class="world-sketch-title" id="worldSketchTitle">How I see the world</h2>
+                    <p>Places I&rsquo;ve drawn. Choose a pin to open the sketch.</p>
+                </header>
+                <div class="world-sketch-main">
+                    <svg class="world-sketch-svg" role="img" aria-label="World map of sketched places"><g id="worldSketchLand"></g><g id="worldSketchPins"></g></svg>
+                    <aside class="world-sketch-panel" id="worldSketchPanel" aria-label="Selected place" aria-live="polite">
+                        <button id="worldSketchBack" type="button">Back to the world</button>
+                        <div class="world-sketch-place-nav" id="worldSketchPlaceNav" hidden>
+                            <button id="worldSketchPrev" type="button" aria-label="Previous sketch">&#8592;</button>
+                            <span></span>
+                            <button id="worldSketchNext" type="button" aria-label="Next sketch">&#8594;</button>
+                        </div>
+                        <h4 id="worldSketchPlaceName"></h4>
+                        <p id="worldSketchCoordinates"></p>
+                        <div class="world-sketch-view" id="worldSketchView"></div>
+                        <img id="worldSketchImage" alt="" tabindex="0" role="button" title="View sketch full screen">
+                    </aside>
+                </div>
+                <dialog class="world-sketch-dialog" id="worldSketchDialog" aria-label="Sketch, full screen">
+                    <button type="button">Close sketch</button>
+                    <img alt="">
+                </dialog>
+            </div>
+        </div>
+    </section>
+
     <!-- Fine Art -->
     <section class="section light-section" id="fine-art" style="border-top:1px solid var(--line);">
         <div class="container">
@@ -523,68 +531,24 @@
         </div>
     </section>
 
-    <!-- Skills -->
-    <section class="section light-section" id="skills" style="border-top:1px solid var(--line);">
+    <!-- Education & Experience -->
+    <section class="section light-section" id="experience" style="border-top:1px solid var(--line);">
         <div class="container">
-            <p class="section-label">Skills</p>
-            <h2 class="huge-heading">Skills</h2>
-            <div class="skills-grid" style="margin-top:2.5rem;">
-                <div class="skill-group">
-                    <h3>Design Software</h3>
-                    <ul class="skill-list">
-                        <li><span class="skill-name">AutoCAD</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Adobe Illustrator</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Adobe Photoshop</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Rhino</span><span class="skill-level intermediate"></span></li>
-                        <li><span class="skill-name">Revit</span><span class="skill-level intermediate"></span></li>
-                        <li><span class="skill-name">Procreate / Canva</span><span class="skill-level proficient"></span></li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Hand Techniques</h3>
-                    <ul class="skill-list">
-                        <li><span class="skill-name">Graphite Drawing</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Charcoal Portraiture</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Colored Pencil</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Oil Painting</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Physical Model Building</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Paper Collage</span><span class="skill-level proficient"></span></li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Architecture Skills</h3>
-                    <ul class="skill-list">
-                        <li><span class="skill-name">Orthographic Projection</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Paraline / Axonometric</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Perspective Drawing</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Site Analysis</span><span class="skill-level intermediate"></span></li>
-                        <li><span class="skill-name">Concept Modeling</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Digital Collage</span><span class="skill-level proficient"></span></li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Other</h3>
-                    <ul class="skill-list">
-                        <li><span class="skill-name">JavaScript / Python</span><span class="skill-level intermediate"></span></li>
-                        <li><span class="skill-name">Graphic Design</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Publication Design</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Photography</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Teaching</span><span class="skill-level proficient"></span></li>
-                        <li><span class="skill-name">Leadership</span><span class="skill-level proficient"></span></li>
-                    </ul>
-                </div>
+            <div class="light-head">
+                <p class="section-label">Experience</p>
+                <h2 class="huge-heading">Education &amp; Experience</h2>
             </div>
-
             <div class="experience-timeline">
-                <h3 class="timeline-title">Education &amp; Experience</h3>
                 <div class="timeline">
-                    <div class="timeline-item"><div class="timeline-date">2025 &ndash; Present</div><div class="timeline-content"><h4>University of Oregon &mdash; B.Arch</h4><p>5-year professional architecture program. Dean&rsquo;s List, 4.1 GPA. Executive Chair, Public Relations &mdash; South Asian Cultural Alliance (SACA). Created Bottu Mag. AIA Student Chapter.</p></div></div>
-                    <div class="timeline-item"><div class="timeline-date">Sep 2026 &ndash; Present</div><div class="timeline-content"><h4>Clark Honors College &mdash; Social Media Producer &amp; Coordinator</h4><p>Update the newsletter and social media posts, and keep the Clark Honors College brand current, consistent, and lively.</p></div></div>
-                    <div class="timeline-item"><div class="timeline-date">Sep 2026 &ndash; Present</div><div class="timeline-content"><h4>Kohler Architects Inc. &mdash; Architecture Intern</h4><p>Handle social media and Houzz posts, help facilitate and create the firm website, and work directly with Matt Kohler on his needs and projects.</p></div></div>
-                    <div class="timeline-item"><div class="timeline-date">Summer 2024</div><div class="timeline-content"><h4>Cal Poly SLO &mdash; Architecture Summer Workshop</h4><p>4-week intensive in design fundamentals, structural engineering, and site/community planning.</p></div></div>
-                    <div class="timeline-item"><div class="timeline-date">2023 &ndash; Present</div><div class="timeline-content"><h4>Brushmi&rsquo;s Designs &mdash; Founder</h4><p>Graphic design business specializing in logos and merchandise.</p></div></div>
-                    <div class="timeline-item"><div class="timeline-date">2021 &ndash; 2024</div><div class="timeline-content"><h4>Ichen Art Academy</h4><p>Mastered charcoal portraiture, oil painting, and digital art. 35+ pieces.</p></div></div>
-                    <div class="timeline-item"><div class="timeline-date">2019 &ndash; 2025</div><div class="timeline-content"><h4>Boy Scouts of America &mdash; Distinguished Eagle Scout</h4><p>Co-founded an all-female troop (60+ members). Eagle Project: community mural.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">2025 &ndash; 2030</div><div class="timeline-content"><h4>University of Oregon &mdash; Bachelor of Architecture</h4><p>Five-year professional program. GPA 3.84; Dean&rsquo;s List (Fall 2025). AIA Student Chapter and South Asian Cultural Alliance (SACA).</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">Nov 2026 &ndash; Present</div><div class="timeline-content"><h4>Freedom By Design (AIAS design-build) &mdash; Project Manager</h4><p>Project manager for the Prince of Peace project.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">Sep 2026 &ndash; Present</div><div class="timeline-content"><h4>Kohler Architects Inc. &mdash; Architecture Intern</h4><p>Work directly with Matt Kohler to support current projects. Help create the firm website and manage social media and Houzz posts.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">Sep 2026 &ndash; Present</div><div class="timeline-content"><h4>Clark Honors College &mdash; Social Media Producer &amp; Coordinator</h4><p>Produce newsletter updates and social posts, keeping the college brand consistent.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">Summer 2024</div><div class="timeline-content"><h4>Cal Poly San Luis Obispo &mdash; Architecture Summer Workshop</h4><p>Four-week workshop in design fundamentals, structural engineering, and site planning; final gallery exhibit.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">2023 &ndash; Present</div><div class="timeline-content"><h4>Brushmi&rsquo;s Designs &mdash; Founder</h4><p>Design logos, branding, and merchandise for organizations and businesses. Clients include a school Bollywood dance team, senior class, SURFBoardE student coalition, and a medical podcast. Designed graphics for Greenlight ADHD, a video game supporting children with ADHD.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">2021 &ndash; 2024</div><div class="timeline-content"><h4>Ichen Art Academy</h4><p>Fine art training; AP Studio Art Bootcamp.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">Volunteer</div><div class="timeline-content"><h4>Architects in Schools</h4><p>Residency at Centennial Elementary School.</p></div></div>
+                    <div class="timeline-item"><div class="timeline-date">2019 &ndash; 2025</div><div class="timeline-content"><h4>Boy Scouts of America &mdash; Eagle Scout</h4><p>Co-founded one of the first all-female troops in the region, which grew to 60+ members. Served as Assistant Senior Patrol Leader; earned 21 merit badges. Planned and executed a community mural at Fremont Christian School as an Eagle Project. Distinguished Eagle Scout Award (2024).</p></div></div>
                 </div>
             </div>
         </div>
@@ -639,5 +603,6 @@
     <button id="toTop" class="to-top" aria-label="Back to top" hidden>&uarr;</button>
 
     <script src="script.js"></script>
+    <script src="world-sketch/map.js"></script>
 </body>
 </html>
