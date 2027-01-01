@@ -16,6 +16,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="world-sketch/map.css">
@@ -45,6 +46,7 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
                 <li><a href="#studios-index">Design Studios</a></li>
+                <li><a href="#logos-merch">Logos &amp; Merch</a></li>
                 <li><a href="#world-sketchbook">World Sketchbook</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#resume">Resume &amp; Contact</a></li>
@@ -397,6 +399,38 @@
         </div>
     </section>
 
+    <!-- LOGOS & MERCH -->
+    <section class="section light-section logos-merch-section" id="logos-merch" aria-labelledby="logosMerchTitle" style="border-top:1px solid var(--line);">
+        <div class="container">
+            <div class="light-head">
+                <h2 class="huge-heading" id="logosMerchTitle">Logos &amp; Merch</h2>
+            </div>
+            <p class="logos-merch-status" id="logosMerchStatus" role="status" aria-live="polite" hidden></p>
+            <div class="logos-merch-viewer" id="logosMerchViewer" role="region" aria-label="Logos and merchandise design diary" tabindex="0">
+                <div class="logos-merch-stage">
+                    <div class="logos-merch-shift" id="logosMerchShift">
+                        <div class="logos-merch-book" id="logosMerchBook">
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-1.jpg" alt="Logos and merchandise diary page 1" loading="lazy"></div>
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-2.jpg" alt="Logos and merchandise diary page 2" loading="lazy"></div>
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-3.jpg" alt="Logos and merchandise diary page 3" loading="lazy"></div>
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-4.jpg" alt="Logos and merchandise diary page 4" loading="lazy"></div>
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-5.jpg" alt="Logos and merchandise diary page 5" loading="lazy"></div>
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-6.jpg" alt="Logos and merchandise diary page 6" loading="lazy"></div>
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-7.jpg" alt="Logos and merchandise diary page 7" loading="lazy"></div>
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-8.jpg" alt="Logos and merchandise diary page 8" loading="lazy"></div>
+                            <div class="logos-merch-page" data-density="soft"><img src="images/logos-merch/pages/page-9.jpg" alt="Logos and merchandise diary page 9" loading="lazy"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="logos-merch-controls" aria-label="Diary page controls">
+                    <button class="logos-merch-prev" id="logosMerchPrev" type="button" aria-label="Previous page" disabled>&#8249;</button>
+                    <span class="logos-merch-count" id="logosMerchCount" aria-live="polite">1 of 9</span>
+                    <button class="logos-merch-next" id="logosMerchNext" type="button" aria-label="Next page">&#8250;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- WORLD SKETCHBOOK -->
     <section class="section light-section world-sketch-section" id="world-sketchbook" aria-labelledby="worldSketchTitle" style="border-top:1px solid var(--line);">
         <div class="container">
@@ -516,5 +550,6 @@
 
     <script src="script.js"></script>
     <script src="world-sketch/map.js"></script>
+    <script src="logos-merch.js"></script>
 </body>
 </html>
